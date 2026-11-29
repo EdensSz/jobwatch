@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-11-29T14:45:38Z",
- "generated_paris": "29/11/2026 15:45",
- "offers_total": 1987,
- "offers_kept": 1334,
- "new_today": 10,
- "reused_from_previous": 1968,
+ "generated_at": "2026-11-29T23:30:45Z",
+ "generated_paris": "30/11/2026 00:30",
+ "offers_total": 1974,
+ "offers_kept": 1324,
+ "new_today": 15,
+ "reused_from_previous": 1966,
  "ai_calls": 0,
  "sources": [
   {
    "name": "HSBC",
    "ok": true,
-   "read": 284,
+   "read": 282,
    "kept": 0,
    "reused": 67
   },
   {
    "name": "J.P. Morgan",
    "ok": true,
-   "read": 153,
+   "read": 149,
    "kept": 0,
    "reused": 19
   },
@@ -73,7 +73,7 @@
   {
    "name": "Adyen",
    "ok": true,
-   "read": 232,
+   "read": 233,
    "kept": 0,
    "reused": 4
   },
@@ -111,8 +111,8 @@
    "name": "OKX",
    "ok": true,
    "read": 386,
-   "kept": 1,
-   "reused": 4
+   "kept": 0,
+   "reused": 5
   },
   {
    "name": "Bybit",
@@ -177,7 +177,7 @@
   {
    "name": "Microsoft",
    "ok": true,
-   "read": 158,
+   "read": 157,
    "kept": 0,
    "reused": 29
   },
@@ -247,7 +247,7 @@
   {
    "name": "Elastic",
    "ok": true,
-   "read": 376,
+   "read": 375,
    "kept": 0,
    "reused": 5
   },
@@ -261,9 +261,9 @@
   {
    "name": "Rubrik",
    "ok": true,
-   "read": 234,
+   "read": 238,
    "kept": 0,
-   "reused": 9
+   "reused": 10
   },
   {
    "name": "Cloudflare",
@@ -282,14 +282,14 @@
   {
    "name": "Airbnb",
    "ok": true,
-   "read": 200,
+   "read": 199,
    "kept": 0,
    "reused": 3
   },
   {
    "name": "Agoda",
    "ok": true,
-   "read": 329,
+   "read": 328,
    "kept": 0,
    "reused": 11
   },
@@ -342,7 +342,7 @@
   {
    "name": "OpenAI",
    "ok": true,
-   "read": 876,
+   "read": 877,
    "kept": 0,
    "reused": 9,
    "ats": "ashby",
@@ -612,7 +612,7 @@
   {
    "name": "Block",
    "ok": true,
-   "read": 183,
+   "read": 184,
    "kept": 0,
    "reused": 3,
    "ats": "greenhouse",
@@ -630,7 +630,7 @@
   {
    "name": "Samsara",
    "ok": true,
-   "read": 317,
+   "read": 311,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -810,7 +810,7 @@
   {
    "name": "Cohere",
    "ok": true,
-   "read": 121,
+   "read": 122,
    "kept": 0,
    "reused": 3,
    "ats": "ashby",
@@ -846,7 +846,7 @@
   {
    "name": "SpaceX",
    "ok": true,
-   "read": 2891,
+   "read": 2893,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -1251,7 +1251,7 @@
   {
    "name": "Airwallex",
    "ok": true,
-   "read": 502,
+   "read": 503,
    "kept": 0,
    "reused": 18,
    "ats": "ashby",
@@ -1485,7 +1485,7 @@
   {
    "name": "Man Group",
    "ok": true,
-   "read": 64,
+   "read": 65,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -2664,9 +2664,9 @@
   {
    "name": "MyCareersFuture (Singapour)",
    "ok": true,
-   "read": 1475,
-   "kept": 15,
-   "reused": 666,
+   "read": 1438,
+   "kept": 5,
+   "reused": 661,
    "aggregator": true
   },
   {
@@ -2681,18 +2681,20 @@
   {
    "name": "JobStreet (Hong Kong)",
    "ok": false,
+   "skipped": true,
    "read": 0,
    "kept": 0,
    "reused": 834,
-   "error": "403 Client Error: Forbidden for url: https://ph.jobstreet.com/api/jobsearch/v5/search?siteKey=PH-Main&sourcesystem=houst"
+   "error": "en quarantaine (4 échecs de suite)"
   },
   {
    "name": "JobStreet (Singapour)",
    "ok": false,
+   "skipped": true,
    "read": 0,
    "kept": 0,
    "reused": 155,
-   "error": "403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&sourcesystem=houst"
+   "error": "en quarantaine (4 échecs de suite)"
   },
   {
    "name": "Jooble",
@@ -2767,25 +2769,25 @@
    "aggregator": true
   }
  ],
- "seconds": 179,
+ "seconds": 180,
  "ai_provider": "",
  "ai_reviewed": 0,
- "ai_pending": 1334,
+ "ai_pending": 1324,
  "ai_models": [],
  "ai_error": "",
  "funnel": {
-  "read": 25505,
-  "reused": 2191,
+  "read": 25464,
+  "reused": 2188,
   "rejected": {
-   "lieu": 17241,
-   "langue": 24,
-   "niveau": 1294,
-   "metier": 909,
+   "lieu": 17249,
+   "langue": 22,
+   "niveau": 1289,
+   "metier": 900,
    "ancienne": 92,
-   "autre": 194
+   "autre": 190
   },
-  "kept": 1334,
-  "langs_ok": 1314,
+  "kept": 1324,
+  "langs_ok": 1304,
   "sources_ok": 314,
   "sources_total": 317
  }
