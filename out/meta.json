@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-28T23:07:29Z",
- "generated_paris": "29/11/2026 00:07",
- "offers_total": 1984,
- "offers_kept": 1330,
- "new_today": 26,
- "reused_from_previous": 1967,
+ "generated_at": "2026-11-29T14:45:38Z",
+ "generated_paris": "29/11/2026 15:45",
+ "offers_total": 1987,
+ "offers_kept": 1334,
+ "new_today": 10,
+ "reused_from_previous": 1968,
  "ai_calls": 0,
  "sources": [
   {
@@ -73,7 +73,7 @@
   {
    "name": "Adyen",
    "ok": true,
-   "read": 233,
+   "read": 232,
    "kept": 0,
    "reused": 4
   },
@@ -111,8 +111,8 @@
    "name": "OKX",
    "ok": true,
    "read": 386,
-   "kept": 0,
-   "reused": 5
+   "kept": 1,
+   "reused": 4
   },
   {
    "name": "Bybit",
@@ -124,7 +124,7 @@
   {
    "name": "Coinbase",
    "ok": true,
-   "read": 256,
+   "read": 257,
    "kept": 0,
    "reused": 1
   },
@@ -177,7 +177,7 @@
   {
    "name": "Microsoft",
    "ok": true,
-   "read": 159,
+   "read": 158,
    "kept": 0,
    "reused": 29
   },
@@ -261,9 +261,9 @@
   {
    "name": "Rubrik",
    "ok": true,
-   "read": 231,
+   "read": 234,
    "kept": 0,
-   "reused": 10
+   "reused": 9
   },
   {
    "name": "Cloudflare",
@@ -289,7 +289,7 @@
   {
    "name": "Agoda",
    "ok": true,
-   "read": 328,
+   "read": 329,
    "kept": 0,
    "reused": 11
   },
@@ -396,7 +396,7 @@
   {
    "name": "Brex",
    "ok": true,
-   "read": 266,
+   "read": 262,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -621,7 +621,7 @@
   {
    "name": "Toast",
    "ok": true,
-   "read": 298,
+   "read": 296,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -630,7 +630,7 @@
   {
    "name": "Samsara",
    "ok": true,
-   "read": 299,
+   "read": 317,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -1089,7 +1089,7 @@
   {
    "name": "Payoneer",
    "ok": true,
-   "read": 94,
+   "read": 96,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -2295,9 +2295,9 @@
   {
    "name": "Delivery Hero",
    "ok": true,
-   "read": 63,
+   "read": 62,
    "kept": 0,
-   "reused": 18,
+   "reused": 17,
    "ats": "smartrecruiters",
    "no_ats": false
   },
@@ -2322,11 +2322,11 @@
   {
    "name": "Personio",
    "ok": true,
-   "read": 1,
+   "read": 0,
    "kept": 0,
    "reused": 0,
-   "ats": "recruitee",
-   "no_ats": false
+   "ats": "",
+   "no_ats": true
   },
   {
    "name": "Bosch",
@@ -2664,9 +2664,9 @@
   {
    "name": "MyCareersFuture (Singapour)",
    "ok": true,
-   "read": 1464,
-   "kept": 6,
-   "reused": 670,
+   "read": 1475,
+   "kept": 15,
+   "reused": 666,
    "aggregator": true
   },
   {
@@ -2681,20 +2681,18 @@
   {
    "name": "JobStreet (Hong Kong)",
    "ok": false,
-   "skipped": true,
    "read": 0,
    "kept": 0,
    "reused": 834,
-   "error": "en quarantaine (3 échecs de suite)"
+   "error": "403 Client Error: Forbidden for url: https://ph.jobstreet.com/api/jobsearch/v5/search?siteKey=PH-Main&sourcesystem=houst"
   },
   {
    "name": "JobStreet (Singapour)",
    "ok": false,
-   "skipped": true,
    "read": 0,
    "kept": 0,
    "reused": 155,
-   "error": "en quarantaine (3 échecs de suite)"
+   "error": "403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&sourcesystem=houst"
   },
   {
    "name": "Jooble",
@@ -2746,11 +2744,11 @@
   },
   {
    "name": "HK Science Park (HKSTP)",
-   "ok": true,
-   "read": 508,
-   "kept": 10,
-   "reused": 27,
-   "aggregator": true
+   "ok": false,
+   "read": 0,
+   "kept": 0,
+   "reused": 10,
+   "error": "Expecting value: line 1 column 1 (char 0)"
   },
   {
    "name": "HKMA",
@@ -2772,23 +2770,23 @@
  "seconds": 179,
  "ai_provider": "",
  "ai_reviewed": 0,
- "ai_pending": 1330,
+ "ai_pending": 1334,
  "ai_models": [],
  "ai_error": "",
  "funnel": {
-  "read": 25987,
-  "reused": 2215,
+  "read": 25505,
+  "reused": 2191,
   "rejected": {
-   "lieu": 17274,
-   "langue": 66,
-   "niveau": 1386,
-   "metier": 1108,
-   "ancienne": 147,
-   "autre": 222
+   "lieu": 17241,
+   "langue": 24,
+   "niveau": 1294,
+   "metier": 909,
+   "ancienne": 92,
+   "autre": 194
   },
-  "kept": 1330,
-  "langs_ok": 1310,
-  "sources_ok": 315,
+  "kept": 1334,
+  "langs_ok": 1314,
+  "sources_ok": 314,
   "sources_total": 317
  }
 }
