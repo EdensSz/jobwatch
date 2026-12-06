@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-06T14:53:41Z",
- "generated_paris": "06/12/2026 15:53",
- "offers_total": 1989,
- "offers_kept": 1355,
- "new_today": 8,
- "reused_from_previous": 1954,
+ "generated_at": "2026-12-06T23:45:46Z",
+ "generated_paris": "07/12/2026 00:45",
+ "offers_total": 1984,
+ "offers_kept": 1354,
+ "new_today": 16,
+ "reused_from_previous": 1973,
  "ai_calls": 0,
  "sources": [
   {
    "name": "HSBC",
    "ok": true,
-   "read": 270,
+   "read": 261,
    "kept": 0,
-   "reused": 57
+   "reused": 58
   },
   {
    "name": "J.P. Morgan",
@@ -179,7 +179,7 @@
    "ok": true,
    "read": 154,
    "kept": 0,
-   "reused": 29
+   "reused": 30
   },
   {
    "name": "Grab",
@@ -198,7 +198,7 @@
   {
    "name": "Databricks",
    "ok": true,
-   "read": 846,
+   "read": 845,
    "kept": 0,
    "reused": 16
   },
@@ -207,7 +207,7 @@
    "ok": true,
    "read": 392,
    "kept": 0,
-   "reused": 18
+   "reused": 19
   },
   {
    "name": "MongoDB",
@@ -233,7 +233,7 @@
   {
    "name": "Zscaler",
    "ok": true,
-   "read": 368,
+   "read": 369,
    "kept": 0,
    "reused": 14
   },
@@ -270,12 +270,12 @@
    "ok": true,
    "read": 540,
    "kept": 0,
-   "reused": 18
+   "reused": 19
   },
   {
    "name": "Anthropic",
    "ok": true,
-   "read": 667,
+   "read": 666,
    "kept": 0,
    "reused": 11
   },
@@ -576,7 +576,7 @@
   {
    "name": "Roblox",
    "ok": true,
-   "read": 257,
+   "read": 259,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -621,7 +621,7 @@
   {
    "name": "Toast",
    "ok": true,
-   "read": 294,
+   "read": 292,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -630,7 +630,7 @@
   {
    "name": "Samsara",
    "ok": true,
-   "read": 292,
+   "read": 299,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -702,7 +702,7 @@
   {
    "name": "Braze",
    "ok": true,
-   "read": 389,
+   "read": 388,
    "kept": 0,
    "reused": 7,
    "ats": "greenhouse",
@@ -846,7 +846,7 @@
   {
    "name": "SpaceX",
    "ok": true,
-   "read": 3363,
+   "read": 3362,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -972,11 +972,11 @@
   {
    "name": "Meta",
    "ok": true,
-   "read": 0,
+   "read": 1,
    "kept": 0,
    "reused": 0,
-   "ats": "",
-   "no_ats": true
+   "ats": "recruitee",
+   "no_ats": false
   },
   {
    "name": "Oracle",
@@ -1190,7 +1190,7 @@
    "ok": true,
    "read": 222,
    "kept": 0,
-   "reused": 39,
+   "reused": 40,
    "ats": "greenhouse",
    "no_ats": false
   },
@@ -2297,7 +2297,7 @@
    "ok": true,
    "read": 61,
    "kept": 0,
-   "reused": 15,
+   "reused": 17,
    "ats": "smartrecruiters",
    "no_ats": false
   },
@@ -2313,7 +2313,7 @@
   {
    "name": "Celonis",
    "ok": true,
-   "read": 234,
+   "read": 237,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -2664,9 +2664,9 @@
   {
    "name": "MyCareersFuture (Singapour)",
    "ok": true,
-   "read": 1482,
-   "kept": 24,
-   "reused": 675,
+   "read": 1446,
+   "kept": 9,
+   "reused": 686,
    "aggregator": true
   },
   {
@@ -2681,18 +2681,20 @@
   {
    "name": "JobStreet (Hong Kong)",
    "ok": false,
+   "skipped": true,
    "read": 0,
    "kept": 0,
    "reused": 834,
-   "error": "403 Client Error: Forbidden for url: https://ph.jobstreet.com/api/jobsearch/v5/search?siteKey=PH-Main&sourcesystem=houst"
+   "error": "en quarantaine (11 échecs de suite)"
   },
   {
    "name": "JobStreet (Singapour)",
    "ok": false,
+   "skipped": true,
    "read": 0,
    "kept": 0,
    "reused": 155,
-   "error": "403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&sourcesystem=houst"
+   "error": "en quarantaine (11 échecs de suite)"
   },
   {
    "name": "Jooble",
@@ -2746,8 +2748,8 @@
    "name": "HK Science Park (HKSTP)",
    "ok": true,
    "read": 471,
-   "kept": 1,
-   "reused": 42,
+   "kept": 0,
+   "reused": 56,
    "aggregator": true
   },
   {
@@ -2767,24 +2769,24 @@
    "aggregator": true
   }
  ],
- "seconds": 189,
+ "seconds": 159,
  "ai_provider": "",
  "ai_reviewed": 0,
- "ai_pending": 1355,
+ "ai_pending": 1354,
  "ai_models": [],
  "ai_error": "",
  "funnel": {
-  "read": 26388,
-  "reused": 2206,
+  "read": 26351,
+  "reused": 2238,
   "rejected": {
-   "lieu": 17726,
-   "langue": 76,
-   "niveau": 1374,
-   "metier": 1023,
+   "lieu": 17732,
+   "langue": 70,
+   "niveau": 1360,
+   "metier": 998,
    "ancienne": 136,
-   "autre": 201
+   "autre": 200
   },
-  "kept": 1355,
+  "kept": 1354,
   "langs_ok": 1332,
   "sources_ok": 315,
   "sources_total": 317
