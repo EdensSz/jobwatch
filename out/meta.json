@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-06T23:45:46Z",
- "generated_paris": "07/12/2026 00:45",
- "offers_total": 1984,
- "offers_kept": 1354,
- "new_today": 16,
- "reused_from_previous": 1973,
+ "generated_at": "2026-12-07T17:51:27Z",
+ "generated_paris": "07/12/2026 18:51",
+ "offers_total": 1989,
+ "offers_kept": 1365,
+ "new_today": 41,
+ "reused_from_previous": 1917,
  "ai_calls": 0,
  "sources": [
   {
    "name": "HSBC",
    "ok": true,
-   "read": 261,
-   "kept": 0,
-   "reused": 58
+   "read": 263,
+   "kept": 1,
+   "reused": 55
   },
   {
    "name": "J.P. Morgan",
    "ok": true,
-   "read": 149,
+   "read": 151,
    "kept": 0,
    "reused": 16
   },
@@ -31,22 +31,22 @@
   {
    "name": "StepStone",
    "ok": true,
-   "read": 62,
+   "read": 61,
    "kept": 0,
    "reused": 0
   },
   {
    "name": "Point72",
    "ok": true,
-   "read": 206,
+   "read": 205,
    "kept": 0,
-   "reused": 8
+   "reused": 9
   },
   {
    "name": "Schonfeld",
    "ok": true,
    "read": 66,
-   "kept": 0,
+   "kept": 1,
    "reused": 0
   },
   {
@@ -66,21 +66,21 @@
   {
    "name": "Stripe",
    "ok": true,
-   "read": 750,
+   "read": 745,
    "kept": 0,
    "reused": 30
   },
   {
    "name": "Adyen",
    "ok": true,
-   "read": 247,
+   "read": 246,
    "kept": 0,
    "reused": 4
   },
   {
    "name": "Carta",
    "ok": true,
-   "read": 81,
+   "read": 78,
    "kept": 0,
    "reused": 2
   },
@@ -96,12 +96,12 @@
    "ok": true,
    "read": 53,
    "kept": 0,
-   "reused": 7
+   "reused": 5
   },
   {
    "name": "Nium",
    "ok": true,
-   "read": 39,
+   "read": 36,
    "kept": 0,
    "reused": 0,
    "ats": "lever",
@@ -110,23 +110,23 @@
   {
    "name": "OKX",
    "ok": true,
-   "read": 400,
-   "kept": 0,
+   "read": 405,
+   "kept": 1,
    "reused": 4
   },
   {
    "name": "Bybit",
    "ok": true,
-   "read": 159,
+   "read": 154,
    "kept": 0,
    "reused": 0
   },
   {
    "name": "Coinbase",
    "ok": true,
-   "read": 259,
+   "read": 258,
    "kept": 0,
-   "reused": 2
+   "reused": 1
   },
   {
    "name": "Ripple",
@@ -138,7 +138,7 @@
   {
    "name": "BitGo",
    "ok": true,
-   "read": 60,
+   "read": 59,
    "kept": 0,
    "reused": 4
   },
@@ -159,9 +159,9 @@
   {
    "name": "Crypto.com",
    "ok": true,
-   "read": 103,
+   "read": 101,
    "kept": 0,
-   "reused": 2,
+   "reused": 1,
    "ats": "lever",
    "no_ats": false
   },
@@ -170,23 +170,23 @@
    "ok": true,
    "read": 14,
    "kept": 0,
-   "reused": 1,
+   "reused": 0,
    "ats": "lever",
    "no_ats": false
   },
   {
    "name": "Microsoft",
    "ok": true,
-   "read": 154,
+   "read": 153,
    "kept": 0,
    "reused": 30
   },
   {
    "name": "Grab",
    "ok": true,
-   "read": 141,
+   "read": 142,
    "kept": 0,
-   "reused": 14
+   "reused": 13
   },
   {
    "name": "ServiceNow",
@@ -198,84 +198,84 @@
   {
    "name": "Databricks",
    "ok": true,
-   "read": 845,
+   "read": 838,
    "kept": 0,
    "reused": 16
   },
   {
    "name": "Datadog",
    "ok": true,
-   "read": 392,
+   "read": 388,
    "kept": 0,
-   "reused": 19
+   "reused": 16
   },
   {
    "name": "MongoDB",
    "ok": true,
-   "read": 432,
+   "read": 428,
    "kept": 0,
    "reused": 6
   },
   {
    "name": "GitLab",
    "ok": true,
-   "read": 231,
+   "read": 228,
    "kept": 0,
    "reused": 4
   },
   {
    "name": "Okta",
    "ok": true,
-   "read": 358,
-   "kept": 0,
+   "read": 355,
+   "kept": 1,
    "reused": 8
   },
   {
    "name": "Zscaler",
    "ok": true,
-   "read": 369,
+   "read": 366,
    "kept": 0,
-   "reused": 14
+   "reused": 13
   },
   {
    "name": "Pure Storage",
    "ok": true,
-   "read": 437,
+   "read": 441,
    "kept": 0,
    "reused": 11
   },
   {
    "name": "Elastic",
    "ok": true,
-   "read": 366,
+   "read": 373,
    "kept": 0,
    "reused": 2
   },
   {
    "name": "Twilio",
    "ok": true,
-   "read": 103,
+   "read": 104,
    "kept": 0,
    "reused": 3
   },
   {
    "name": "Rubrik",
    "ok": true,
-   "read": 230,
+   "read": 228,
    "kept": 0,
-   "reused": 7
+   "reused": 6
   },
   {
    "name": "Cloudflare",
    "ok": true,
-   "read": 540,
+   "read": 536,
    "kept": 0,
-   "reused": 19
+   "reused": 18
   },
   {
    "name": "Anthropic",
    "ok": true,
-   "read": 666,
+   "read": 677,
    "kept": 0,
    "reused": 11
   },
@@ -289,14 +289,14 @@
   {
    "name": "Agoda",
    "ok": true,
-   "read": 323,
+   "read": 317,
    "kept": 0,
    "reused": 7
   },
   {
    "name": "Pinterest",
    "ok": true,
-   "read": 145,
+   "read": 146,
    "kept": 0,
    "reused": 2
   },
@@ -330,28 +330,28 @@
    "ok": true,
    "read": 2000,
    "kept": 0,
-   "reused": 9
+   "reused": 8
   },
   {
    "name": "Netflix",
    "ok": true,
-   "read": 32,
+   "read": 26,
    "kept": 0,
-   "reused": 12
+   "reused": 9
   },
   {
    "name": "OpenAI",
    "ok": true,
    "read": 884,
    "kept": 0,
-   "reused": 10,
+   "reused": 9,
    "ats": "ashby",
    "no_ats": false
   },
   {
    "name": "Scale AI",
    "ok": true,
-   "read": 160,
+   "read": 159,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -360,7 +360,7 @@
   {
    "name": "Notion",
    "ok": true,
-   "read": 177,
+   "read": 174,
    "kept": 0,
    "reused": 9,
    "ats": "ashby",
@@ -396,7 +396,7 @@
   {
    "name": "Brex",
    "ok": true,
-   "read": 260,
+   "read": 265,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -414,7 +414,7 @@
   {
    "name": "Robinhood",
    "ok": true,
-   "read": 179,
+   "read": 177,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -432,7 +432,7 @@
   {
    "name": "Chime",
    "ok": true,
-   "read": 77,
+   "read": 78,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -441,7 +441,7 @@
   {
    "name": "Dropbox",
    "ok": true,
-   "read": 78,
+   "read": 79,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -459,7 +459,7 @@
   {
    "name": "Lyft",
    "ok": true,
-   "read": 147,
+   "read": 145,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -468,7 +468,7 @@
   {
    "name": "Reddit",
    "ok": true,
-   "read": 171,
+   "read": 175,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -486,7 +486,7 @@
   {
    "name": "Snowflake",
    "ok": true,
-   "read": 399,
+   "read": 401,
    "kept": 0,
    "reused": 6,
    "ats": "ashby",
@@ -531,9 +531,9 @@
   {
    "name": "Miro",
    "ok": true,
-   "read": 13,
+   "read": 11,
    "kept": 0,
-   "reused": 1,
+   "reused": 0,
    "ats": "ashby",
    "no_ats": false
   },
@@ -549,7 +549,7 @@
   {
    "name": "Gusto",
    "ok": true,
-   "read": 84,
+   "read": 86,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -558,7 +558,7 @@
   {
    "name": "Coursera",
    "ok": true,
-   "read": 33,
+   "read": 34,
    "kept": 0,
    "reused": 1,
    "ats": "greenhouse",
@@ -567,7 +567,7 @@
   {
    "name": "Duolingo",
    "ok": true,
-   "read": 58,
+   "read": 59,
    "kept": 0,
    "reused": 1,
    "ats": "greenhouse",
@@ -603,7 +603,7 @@
   {
    "name": "Riot Games",
    "ok": true,
-   "read": 193,
+   "read": 191,
    "kept": 0,
    "reused": 7,
    "ats": "greenhouse",
@@ -612,7 +612,7 @@
   {
    "name": "Block",
    "ok": true,
-   "read": 178,
+   "read": 180,
    "kept": 0,
    "reused": 3,
    "ats": "greenhouse",
@@ -621,7 +621,7 @@
   {
    "name": "Toast",
    "ok": true,
-   "read": 292,
+   "read": 276,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -630,7 +630,7 @@
   {
    "name": "Samsara",
    "ok": true,
-   "read": 299,
+   "read": 302,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -657,7 +657,7 @@
   {
    "name": "Snyk",
    "ok": true,
-   "read": 33,
+   "read": 34,
    "kept": 0,
    "reused": 0,
    "ats": "ashby",
@@ -666,7 +666,7 @@
   {
    "name": "Wiz",
    "ok": true,
-   "read": 96,
+   "read": 97,
    "kept": 0,
    "reused": 1,
    "ats": "greenhouse",
@@ -675,7 +675,7 @@
   {
    "name": "Vanta",
    "ok": true,
-   "read": 56,
+   "read": 55,
    "kept": 0,
    "reused": 1,
    "ats": "ashby",
@@ -693,7 +693,7 @@
   {
    "name": "Klaviyo",
    "ok": true,
-   "read": 131,
+   "read": 129,
    "kept": 0,
    "reused": 1,
    "ats": "greenhouse",
@@ -702,7 +702,7 @@
   {
    "name": "Braze",
    "ok": true,
-   "read": 388,
+   "read": 389,
    "kept": 0,
    "reused": 7,
    "ats": "greenhouse",
@@ -711,7 +711,7 @@
   {
    "name": "Amplitude",
    "ok": true,
-   "read": 52,
+   "read": 50,
    "kept": 0,
    "reused": 0,
    "ats": "ashby",
@@ -765,7 +765,7 @@
   {
    "name": "Calendly",
    "ok": true,
-   "read": 4,
+   "read": 3,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -810,7 +810,7 @@
   {
    "name": "Cohere",
    "ok": true,
-   "read": 113,
+   "read": 112,
    "kept": 0,
    "reused": 2,
    "ats": "ashby",
@@ -828,7 +828,7 @@
   {
    "name": "Perplexity",
    "ok": true,
-   "read": 143,
+   "read": 142,
    "kept": 0,
    "reused": 0,
    "ats": "ashby",
@@ -846,7 +846,7 @@
   {
    "name": "SpaceX",
    "ok": true,
-   "read": 3362,
+   "read": 3398,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -855,7 +855,7 @@
   {
    "name": "Spotify",
    "ok": true,
-   "read": 110,
+   "read": 105,
    "kept": 0,
    "reused": 1,
    "ats": "lever",
@@ -1044,7 +1044,7 @@
   {
    "name": "Monzo",
    "ok": true,
-   "read": 66,
+   "read": 65,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -1089,7 +1089,7 @@
   {
    "name": "Payoneer",
    "ok": true,
-   "read": 101,
+   "read": 99,
    "kept": 0,
    "reused": 1,
    "ats": "greenhouse",
@@ -1116,7 +1116,7 @@
   {
    "name": "Ebury",
    "ok": true,
-   "read": 180,
+   "read": 179,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -1125,7 +1125,7 @@
   {
    "name": "Qonto",
    "ok": true,
-   "read": 60,
+   "read": 62,
    "kept": 0,
    "reused": 0,
    "ats": "ashby",
@@ -1134,7 +1134,7 @@
   {
    "name": "Pennylane",
    "ok": true,
-   "read": 210,
+   "read": 200,
    "kept": 0,
    "reused": 0,
    "ats": "ashby",
@@ -1143,11 +1143,11 @@
   {
    "name": "Swile",
    "ok": true,
-   "read": 23,
+   "read": 0,
    "kept": 0,
    "reused": 0,
-   "ats": "lever",
-   "no_ats": false
+   "ats": "",
+   "no_ats": true
   },
   {
    "name": "Spendesk",
@@ -1179,7 +1179,7 @@
   {
    "name": "Circle",
    "ok": true,
-   "read": 3,
+   "read": 2,
    "kept": 0,
    "reused": 0,
    "ats": "ashby",
@@ -1188,7 +1188,7 @@
   {
    "name": "Binance",
    "ok": true,
-   "read": 222,
+   "read": 224,
    "kept": 0,
    "reused": 40,
    "ats": "greenhouse",
@@ -1197,7 +1197,7 @@
   {
    "name": "Bitpanda",
    "ok": true,
-   "read": 26,
+   "read": 25,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -1251,7 +1251,7 @@
   {
    "name": "Airwallex",
    "ok": true,
-   "read": 519,
+   "read": 520,
    "kept": 0,
    "reused": 20,
    "ats": "ashby",
@@ -1278,7 +1278,7 @@
   {
    "name": "Xendit",
    "ok": true,
-   "read": 19,
+   "read": 18,
    "kept": 0,
    "reused": 1,
    "ats": "greenhouse",
@@ -1341,7 +1341,7 @@
   {
    "name": "iCapital",
    "ok": true,
-   "read": 224,
+   "read": 223,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -1350,7 +1350,7 @@
   {
    "name": "Moonfare",
    "ok": true,
-   "read": 18,
+   "read": 13,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -1368,7 +1368,7 @@
   {
    "name": "Clearwater Analytics",
    "ok": true,
-   "read": 15,
+   "read": 14,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -1377,7 +1377,7 @@
   {
    "name": "Juniper Square",
    "ok": true,
-   "read": 47,
+   "read": 45,
    "kept": 0,
    "reused": 0,
    "ats": "ashby",
@@ -1413,7 +1413,7 @@
   {
    "name": "Alan",
    "ok": true,
-   "read": 143,
+   "read": 138,
    "kept": 0,
    "reused": 0,
    "ats": "ashby",
@@ -1431,7 +1431,7 @@
   {
    "name": "Bridgewater",
    "ok": true,
-   "read": 18,
+   "read": 17,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -1485,7 +1485,7 @@
   {
    "name": "Man Group",
    "ok": true,
-   "read": 63,
+   "read": 60,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -1521,7 +1521,7 @@
   {
    "name": "IMC Trading",
    "ok": true,
-   "read": 142,
+   "read": 139,
    "kept": 0,
    "reused": 3,
    "ats": "greenhouse",
@@ -1539,7 +1539,7 @@
   {
    "name": "Jump Trading",
    "ok": true,
-   "read": 80,
+   "read": 77,
    "kept": 0,
    "reused": 1,
    "ats": "greenhouse",
@@ -1584,11 +1584,11 @@
   {
    "name": "PAI Partners",
    "ok": true,
-   "read": 0,
+   "read": 5,
    "kept": 0,
    "reused": 0,
-   "ats": "",
-   "no_ats": true
+   "ats": "recruitee",
+   "no_ats": false
   },
   {
    "name": "EQT",
@@ -2223,7 +2223,7 @@
   {
    "name": "Doctolib",
    "ok": true,
-   "read": 137,
+   "read": 135,
    "kept": 0,
    "reused": 0,
    "ats": "ashby",
@@ -2232,7 +2232,7 @@
   {
    "name": "BlaBlaCar",
    "ok": true,
-   "read": 9,
+   "read": 7,
    "kept": 0,
    "reused": 0,
    "ats": "lever",
@@ -2268,7 +2268,7 @@
   {
    "name": "Dataiku",
    "ok": true,
-   "read": 17,
+   "read": 19,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -2295,9 +2295,9 @@
   {
    "name": "Delivery Hero",
    "ok": true,
-   "read": 61,
+   "read": 64,
    "kept": 0,
-   "reused": 17,
+   "reused": 16,
    "ats": "smartrecruiters",
    "no_ats": false
   },
@@ -2313,7 +2313,7 @@
   {
    "name": "Celonis",
    "ok": true,
-   "read": 237,
+   "read": 235,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -2331,7 +2331,7 @@
   {
    "name": "Bosch",
    "ok": true,
-   "read": 20,
+   "read": 18,
    "kept": 0,
    "reused": 3,
    "ats": "smartrecruiters",
@@ -2664,9 +2664,9 @@
   {
    "name": "MyCareersFuture (Singapour)",
    "ok": true,
-   "read": 1446,
-   "kept": 9,
-   "reused": 686,
+   "read": 1463,
+   "kept": 39,
+   "reused": 641,
    "aggregator": true
   },
   {
@@ -2681,20 +2681,18 @@
   {
    "name": "JobStreet (Hong Kong)",
    "ok": false,
-   "skipped": true,
    "read": 0,
    "kept": 0,
    "reused": 834,
-   "error": "en quarantaine (11 échecs de suite)"
+   "error": "403 Client Error: Forbidden for url: https://ph.jobstreet.com/api/jobsearch/v5/search?siteKey=PH-Main&sourcesystem=houst"
   },
   {
    "name": "JobStreet (Singapour)",
    "ok": false,
-   "skipped": true,
    "read": 0,
    "kept": 0,
    "reused": 155,
-   "error": "en quarantaine (11 échecs de suite)"
+   "error": "403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&sourcesystem=houst"
   },
   {
    "name": "Jooble",
@@ -2747,9 +2745,9 @@
   {
    "name": "HK Science Park (HKSTP)",
    "ok": true,
-   "read": 471,
-   "kept": 0,
-   "reused": 56,
+   "read": 473,
+   "kept": 9,
+   "reused": 6,
    "aggregator": true
   },
   {
@@ -2769,25 +2767,25 @@
    "aggregator": true
   }
  ],
- "seconds": 159,
+ "seconds": 205,
  "ai_provider": "",
  "ai_reviewed": 0,
- "ai_pending": 1354,
+ "ai_pending": 1365,
  "ai_models": [],
  "ai_error": "",
  "funnel": {
-  "read": 26351,
-  "reused": 2238,
+  "read": 26301,
+  "reused": 2122,
   "rejected": {
-   "lieu": 17732,
-   "langue": 70,
-   "niveau": 1360,
-   "metier": 998,
-   "ancienne": 136,
-   "autre": 200
+   "lieu": 17633,
+   "langue": 83,
+   "niveau": 1382,
+   "metier": 1064,
+   "ancienne": 134,
+   "autre": 198
   },
-  "kept": 1354,
-  "langs_ok": 1332,
+  "kept": 1365,
+  "langs_ok": 1342,
   "sources_ok": 315,
   "sources_total": 317
  }
