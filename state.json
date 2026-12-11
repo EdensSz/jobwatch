@@ -107,7 +107,7 @@
   },
   "ai_h": "ddfa03b22350",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774612187323": {
@@ -256,7 +256,7 @@
   },
   "ai_h": "d9fdfae467e8",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774612203357": {
@@ -298,7 +298,7 @@
   },
   "ai_h": "5c118ad1f7c1",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "J.P. Morgan::210740052": {
@@ -321,7 +321,7 @@
   },
   "ai_h": "1022b93d77cd",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "J.P. Morgan::210806229": {
@@ -371,7 +371,7 @@
   },
   "ai_h": "666627f9d5ea",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Fidelity International::/job/Hong-Kong-Office-New/Marketing-Specialist--6-month-contract-_J71823": {
@@ -1085,19 +1085,19 @@
  "HSBC::563774612543983": {
   "first_seen": "2026-11-16",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774612516467": {
   "first_seen": "2026-11-16",
   "rej": "chinois fortement souhait\u00e9",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774612472351": {
   "first_seen": "2026-11-16",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774612462916": {
@@ -1115,7 +1115,7 @@
  "HSBC::563774612411133": {
   "first_seen": "2026-11-16",
   "rej": "7 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774612373236": {
@@ -1133,7 +1133,7 @@
  "HSBC::563774612285826": {
   "first_seen": "2026-11-16",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774612243806": {
@@ -1151,7 +1151,7 @@
  "HSBC::563774612225211": {
   "first_seen": "2026-11-16",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774612144658": {
@@ -1181,7 +1181,7 @@
  "HSBC::563774612030528": {
   "first_seen": "2026-11-16",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774612027535": {
@@ -1198,7 +1198,7 @@
  "HSBC::563774612021997": {
   "first_seen": "2026-11-16",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774612016323": {
@@ -1216,13 +1216,13 @@
  "HSBC::563774611806705": {
   "first_seen": "2026-11-16",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774611786948": {
   "first_seen": "2026-11-16",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774611586174": {
@@ -1233,13 +1233,13 @@
  "HSBC::563774611445550": {
   "first_seen": "2026-11-16",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774611111601": {
   "first_seen": "2026-11-16",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "ai": {
    "exclude": false,
    "exclude_reason": "",
@@ -1296,7 +1296,7 @@
  "HSBC::563774611060797": {
   "first_seen": "2026-11-16",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774610838988": {
@@ -1308,7 +1308,7 @@
  "HSBC::563774609620236": {
   "first_seen": "2026-11-16",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774609441388": {
@@ -1342,19 +1342,19 @@
  "HSBC::563774607742533": {
   "first_seen": "2026-11-16",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774607739311": {
   "first_seen": "2026-11-16",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774607739219": {
   "first_seen": "2026-11-16",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774607725321": {
@@ -1375,19 +1375,19 @@
  "HSBC::563774607714766": {
   "first_seen": "2026-11-16",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774607703148": {
   "first_seen": "2026-11-16",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774607686462": {
   "first_seen": "2026-11-16",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774612648491": {
@@ -1475,7 +1475,7 @@
  "HSBC::563774612557150": {
   "first_seen": "2026-11-16",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774612543981": {
@@ -1487,7 +1487,7 @@
  "HSBC::563774612520254": {
   "first_seen": "2026-11-16",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774612463474": {
@@ -1558,7 +1558,7 @@
  "HSBC::563774612026054": {
   "first_seen": "2026-11-16",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774611738604": {
@@ -1610,7 +1610,7 @@
  "J.P. Morgan::210808744": {
   "first_seen": "2026-11-16",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "J.P. Morgan::210805733": {
@@ -1634,13 +1634,13 @@
  "J.P. Morgan::210808760": {
   "first_seen": "2026-11-16",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "J.P. Morgan::210806194": {
   "first_seen": "2026-11-16",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "J.P. Morgan::210775690": {
@@ -1865,7 +1865,7 @@
  "HSBC::563774612507240": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "ai": {
    "exclude": false,
    "exclude_reason": "",
@@ -1946,31 +1946,31 @@
  "HSBC::563774612387557": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774610033718": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774612384586": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774611755229": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "J.P. Morgan::210806692": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "J.P. Morgan::210808653": {
@@ -1982,13 +1982,13 @@
  "J.P. Morgan::210808662": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "J.P. Morgan::210713035": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "J.P. Morgan::210790687": {
@@ -2054,19 +2054,19 @@
  "Point72::8905015002": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Point72::8545515002": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Point72::8923145002": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Point72::8924790002": {
@@ -2558,7 +2558,7 @@
  "Stripe::8345653": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::7789539": {
@@ -2570,25 +2570,25 @@
  "Stripe::7528816": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8348835": {
   "first_seen": "2026-11-17",
   "rej": "cor\u00e9en requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8348731": {
   "first_seen": "2026-11-17",
   "rej": "7 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8324997": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8326105": {
@@ -2600,19 +2600,19 @@
  "Stripe::8188088": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8174160": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8040940": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8355357": {
@@ -2624,7 +2624,7 @@
  "Stripe::8345657": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8352238": {
@@ -2636,19 +2636,19 @@
  "Stripe::8349481": {
   "first_seen": "2026-11-17",
   "rej": "cor\u00e9en requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8349475": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8355374": {
   "first_seen": "2026-11-17",
   "rej": "cor\u00e9en requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8230296": {
@@ -2660,49 +2660,49 @@
  "Stripe::8336062": {
   "first_seen": "2026-11-17",
   "rej": "8 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8334550": {
   "first_seen": "2026-11-17",
   "rej": "8 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8141829": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8195058": {
   "first_seen": "2026-11-17",
   "rej": "4 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8351589": {
   "first_seen": "2026-11-17",
   "rej": "6 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8325019": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8199593": {
   "first_seen": "2026-11-17",
   "rej": "6 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8267105": {
   "first_seen": "2026-11-17",
   "rej": "7 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8179341": {
@@ -2714,13 +2714,13 @@
  "Stripe::8123400": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::8184893": {
   "first_seen": "2026-11-17",
   "rej": "8 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Stripe::7955056": {
@@ -2732,19 +2732,19 @@
  "Adyen::8080994": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Wise::744000156724589": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Wise::744000156540949": {
   "first_seen": "2026-11-17",
   "rej": "tha\u00ef requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Wise::744000162022579": {
@@ -2768,7 +2768,7 @@
  "OKX::8032296003": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "OKX::8032284003": {
@@ -2786,7 +2786,7 @@
  "Coinbase::8348533": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Ripple::8225681": {
@@ -2804,7 +2804,7 @@
  "Ripple::8286436": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "BitGo::8523894002": {
@@ -2846,13 +2846,13 @@
  "Microsoft::1970393557056042": {
   "first_seen": "2026-11-17",
   "rej": "4 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Microsoft::1970393557048324": {
   "first_seen": "2026-11-17",
   "rej": "6 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Microsoft::1970393557020824": {
@@ -2888,7 +2888,7 @@
  "Microsoft::1970393557048094": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Microsoft::1970393557040328": {
@@ -2912,13 +2912,13 @@
  "Microsoft::1970393557041801": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Microsoft::1970393557037806": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Microsoft::1970393557040439": {
@@ -2948,13 +2948,13 @@
  "Microsoft::1970393557006853": {
   "first_seen": "2026-11-17",
   "rej": "6 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Microsoft::1970393557005287": {
   "first_seen": "2026-11-17",
   "rej": "6 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Microsoft::1970393557074702": {
@@ -2972,13 +2972,13 @@
  "Microsoft::1970393557070243": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Microsoft::1970393557070831": {
   "first_seen": "2026-11-17",
   "rej": "langue asiatique requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Microsoft::1970393557070325": {
@@ -2996,7 +2996,7 @@
  "Microsoft::1970393557054182": {
   "first_seen": "2026-11-17",
   "rej": "4 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Microsoft::1970393557050935": {
@@ -3032,7 +3032,7 @@
  "Microsoft::1970393557040866": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Microsoft::1970393557006930": {
@@ -3050,13 +3050,13 @@
  "Grab::744000161770359": {
   "first_seen": "2026-11-17",
   "rej": "6 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Grab::744000161019199": {
   "first_seen": "2026-11-17",
   "rej": "8 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Grab::744000160126829": {
@@ -3248,7 +3248,7 @@
  "Databricks::8874579002": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Databricks::8495065002": {
@@ -3260,13 +3260,13 @@
  "Databricks::8438948002": {
   "first_seen": "2026-11-17",
   "rej": "vietnamien requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Databricks::8878095002": {
   "first_seen": "2026-11-17",
   "rej": "tha\u00ef requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Databricks::8194916002": {
@@ -3278,7 +3278,7 @@
  "Databricks::8501186002": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Databricks::8440940002": {
@@ -3296,25 +3296,25 @@
  "Databricks::8878066002": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Databricks::7856268002": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Databricks::8569594002": {
   "first_seen": "2026-11-17",
   "rej": "7 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Databricks::8569574002": {
   "first_seen": "2026-11-17",
   "rej": "7 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Databricks::8783602002": {
@@ -3326,25 +3326,25 @@
  "Databricks::8916466002": {
   "first_seen": "2026-11-17",
   "rej": "7 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Databricks::8910854002": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Databricks::8910842002": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Databricks::8880406002": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Datadog::6009777": {
@@ -3374,13 +3374,13 @@
  "Datadog::7435209": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Datadog::7526356": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Datadog::7703553": {
@@ -3416,7 +3416,7 @@
  "Datadog::6523631": {
   "first_seen": "2026-11-17",
   "rej": "langue asiatique requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Datadog::7439145": {
@@ -3434,13 +3434,13 @@
  "Datadog::8247518": {
   "first_seen": "2026-11-17",
   "rej": "8 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Datadog::8255788": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Datadog::7439569": {
@@ -3494,7 +3494,7 @@
  "Okta::7992071": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Okta::8348116": {
@@ -3512,13 +3512,13 @@
  "Okta::8288308": {
   "first_seen": "2026-11-17",
   "rej": "10 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Okta::8269057": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Okta::8288480": {
@@ -3542,25 +3542,25 @@
  "Okta::8302473": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Zscaler::5215890007": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Zscaler::5179814007": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Zscaler::5159494007": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Zscaler::5251772007": {
@@ -3596,7 +3596,7 @@
  "Zscaler::5282845007": {
   "first_seen": "2026-11-17",
   "rej": "10 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Zscaler::5276814007": {
@@ -3620,7 +3620,7 @@
  "Zscaler::5256297007": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Zscaler::5263598007": {
@@ -3656,13 +3656,13 @@
  "Pure Storage::8232423": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Pure Storage::8354970": {
   "first_seen": "2026-11-17",
   "rej": "8 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Pure Storage::7457367": {
@@ -3674,25 +3674,25 @@
  "Pure Storage::8354993": {
   "first_seen": "2026-11-17",
   "rej": "8 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Pure Storage::8212900": {
   "first_seen": "2026-11-17",
   "rej": "langue asiatique requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Pure Storage::8276078": {
   "first_seen": "2026-11-17",
   "rej": "langue asiatique requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Pure Storage::8096029": {
   "first_seen": "2026-11-17",
   "rej": "8 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Pure Storage::8334476": {
@@ -3704,19 +3704,19 @@
  "Pure Storage::8055027": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Pure Storage::8090534": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Pure Storage::8232341": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Elastic::8246948": {
@@ -3740,13 +3740,13 @@
  "Twilio::8125581": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Twilio::6372770": {
   "first_seen": "2026-11-17",
   "rej": "12 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Twilio::8178812": {
@@ -3758,13 +3758,13 @@
  "Twilio::8350289": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Rubrik::8370557": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Rubrik::8223043": {
@@ -3806,13 +3806,13 @@
  "Rubrik::8223214": {
   "first_seen": "2026-11-17",
   "rej": "langue asiatique requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Cloudflare::8332958": {
   "first_seen": "2026-11-17",
   "rej": "tagalog requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Cloudflare::8378851": {
@@ -3824,25 +3824,25 @@
  "Cloudflare::7868936": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Cloudflare::8332960": {
   "first_seen": "2026-11-17",
   "rej": "indon\u00e9sien / malais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Cloudflare::8332956": {
   "first_seen": "2026-11-17",
   "rej": "tagalog requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Cloudflare::8155946": {
   "first_seen": "2026-11-17",
   "rej": "10 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Cloudflare::8378849": {
@@ -3854,55 +3854,55 @@
  "Anthropic::5456491008": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Anthropic::5477774008": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Anthropic::5479890008": {
   "first_seen": "2026-11-17",
   "rej": "10 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Anthropic::5391356008": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Anthropic::5458159008": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Anthropic::5460521008": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Airbnb::8345532": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Airbnb::8236127": {
   "first_seen": "2026-11-17",
   "rej": "6 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Airbnb::8349111": {
   "first_seen": "2026-11-17",
   "rej": "10 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Agoda::8114016": {
@@ -3938,19 +3938,19 @@
  "Agoda::8280925": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Agoda::8345104": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Agoda::7946210": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Agoda::8210432": {
@@ -3968,13 +3968,13 @@
  "Agoda::8163672": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Agoda::6774775": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Agoda::8238672": {
@@ -3986,7 +3986,7 @@
  "Agoda::7294490": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Pinterest::8016642": {
@@ -3998,7 +3998,7 @@
  "Pinterest::8336037": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Pinterest::8247248": {
@@ -4016,13 +4016,13 @@
  "Figma::6161021004": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Figma::6231832004": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774608994127": {
@@ -4031,7 +4031,7 @@
  "General Atlantic::6194607004": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Point72::8932491002": {
@@ -4100,7 +4100,7 @@
  "Point72::8660807002": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Point72::8878966002": {
@@ -4722,7 +4722,7 @@
  "Adyen::7840869": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Adyen::8300220": {
@@ -4737,19 +4737,19 @@
  "Carta::7997771003": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Thunes::8011551003": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Wise::744000159036311": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Wise::744000155902634": {
@@ -4773,13 +4773,13 @@
  "BitGo::8384217002": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "BitGo::8895178002": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Anchorage Digital::b0455cc0-8c0d-4dd0-9b1c-17196d92a666": {
@@ -4975,7 +4975,7 @@
  "GitLab::8884627002": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "GitLab::8887399002": {
@@ -5008,13 +5008,13 @@
  "Cloudflare::8219758": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Cloudflare::8384969": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Cloudflare::8326749": {
@@ -5038,7 +5038,7 @@
  "Figma::6144873004": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Figma::6233207004": {
@@ -5103,18 +5103,18 @@
    "fail": 3
   },
   "HSBC": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Morgan Stanley": {
    "last_try": "2026-11-17",
    "fail": 3
   },
   "J.P. Morgan": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Julius Baer": {
    "last_try": "2026-11-17",
@@ -5179,29 +5179,29 @@
    "fail": 3
   },
   "General Atlantic": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "StepStone": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Point72": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Schonfeld": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "ExodusPoint": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "PIMCO": {
    "last_try": "2026-11-17",
@@ -5354,84 +5354,84 @@
    "fail": 3
   },
   "Stripe": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Adyen": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Carta": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Thunes": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Wise": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Nium": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "OKX": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Bybit": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Coinbase": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Ripple": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "BitGo": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Fireblocks": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Gemini": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Crypto.com": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Anchorage Digital": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Microsoft": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Salesforce": {
    "last_try": "2026-11-17",
@@ -5470,109 +5470,109 @@
    "fail": 3
   },
   "Grab": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "ServiceNow": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Databricks": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Datadog": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "MongoDB": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "GitLab": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Okta": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Zscaler": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Pure Storage": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Elastic": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Twilio": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Rubrik": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Cloudflare": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Anthropic": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Airbnb": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Agoda": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Pinterest": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Figma": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Palantir": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Ninja Van": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Amazon / AWS": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Intel": {
    "last_try": "2026-11-17",
@@ -5627,1367 +5627,1367 @@
    "fail": 1
   },
   "Netflix": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "OpenAI": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Scale AI": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Notion": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Ramp": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Rippling": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Deel": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Brex": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Plaid": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Robinhood": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Affirm": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Chime": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Dropbox": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "DoorDash": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Lyft": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Reddit": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Discord": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Snowflake": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Asana": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "HubSpot": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Intercom": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Canva": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Miro": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Airtable": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Gusto": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Coursera": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Duolingo": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Roblox": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Unity": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Epic Games": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Riot Games": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Block": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Toast": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Samsara": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Confluent": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "HashiCorp": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Snyk": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Wiz": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Vanta": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Gong": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Klaviyo": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Braze": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Amplitude": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Mixpanel": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Algolia": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Contentful": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Postman": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Grammarly": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Calendly": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Zapier": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Webflow": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Retool": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Vercel": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Cohere": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Hugging Face": {
-   "last_try": "2026-12-10",
-   "fail": 0,
+   "last_try": "2026-12-11",
+   "fail": 1,
    "last_ok": "2026-12-10T21:35+00:00"
   },
   "Perplexity": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Anduril": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "SpaceX": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Spotify": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Uber": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Zoom": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Atlassian": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Shopify": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Squarespace": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Twitch": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Instacart": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Snap": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "LinkedIn": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Bloomberg": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Google": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Apple": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Meta": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Oracle": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "IBM": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Cisco": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "AMD": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Qualcomm": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Accenture": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Revolut": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Monzo": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "N26": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Klarna": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Checkout.com": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Rapyd": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Payoneer": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Marqeta": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Remitly": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Ebury": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Qonto": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Pennylane": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Swile": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Spendesk": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Ledger": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Kraken": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Circle": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Binance": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Bitpanda": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Animoca Brands": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "HashKey": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Amber Group": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Matrixport": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Galaxy Digital": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Airwallex": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Aspire": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "YouTrip": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Xendit": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "dLocal": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Funding Societies": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Endowus": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "StashAway": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Syfe": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Addepar": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "iCapital": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Moonfare": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Allfunds": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Clearwater Analytics": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Juniper Square": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Forge Global": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Titanbay": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Yieldstreet": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Alan": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Lydia": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Bridgewater": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "AQR": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Two Sigma": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Millennium": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Balyasny": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "D. E. Shaw": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Man Group": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Marshall Wace": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Jane Street": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Optiver": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "IMC Trading": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Hudson River Trading": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Jump Trading": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Citadel": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Tikehau Capital": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Ardian": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Eurazeo": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "PAI Partners": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "EQT": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "CVC Capital Partners": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Permira": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Cinven": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Hg": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "TPG": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Warburg Pincus": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Advent International": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Hillhouse": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "PAG": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Partners Group": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Pantheon": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Adams Street": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Coller Capital": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Lexington Partners": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "KKR": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Goldman Sachs": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Nomura": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Standard Chartered": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Schroders": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Amundi": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "AXA Investment Managers": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Natixis": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Robeco": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Allianz Global Investors": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Vanguard": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Charles Schwab": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Nuveen": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Principal": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Temasek": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "GIC": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Danone": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "L'Or\u00e9al": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "LVMH": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Kering": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Herm\u00e8s": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Chanel": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Pernod Ricard": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Michelin": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Schneider Electric": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Capgemini": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Dassault Syst\u00e8mes": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Airbus": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Safran": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Thales": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "TotalEnergies": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Engie": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "AXA": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Sanofi": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "BNP Paribas": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Cr\u00e9dit Agricole": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Nestl\u00e9": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Novartis": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Roche": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "ABB": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Siemens": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "SAP": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Allianz": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Adidas": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "ASML": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Heineken": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "BP": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Diageo": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Reckitt": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "GSK": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "AstraZeneca": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Booking.com": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Ubisoft": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Criteo": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Doctolib": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "BlaBlaCar": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Mirakl": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Contentsquare": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Back Market": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Dataiku": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Vinted": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Bolt": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Delivery Hero": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Zalando": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Celonis": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Personio": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Bosch": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "IKEA": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Mistral AI": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Procter & Gamble": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Coca-Cola": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "PepsiCo": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Mondelez": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Johnson & Johnson": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Pfizer": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Est\u00e9e Lauder": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "McKinsey": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "BCG": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Bain & Company": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Deloitte": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "EY": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "KPMG": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Sea Group": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Shopee": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Lazada": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Gojek": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "ShopBack": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Carousell": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "PropertyGuru": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Razer": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Lalamove": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Klook": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Trip.com": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Rakuten": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Mercari": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "SmartNews": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Money Forward": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Sony": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Fast Retailing (Uniqlo)": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "TikTok / ByteDance": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Alibaba": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Tencent": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Ant International": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "MyCareersFuture (Singapour)": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "JobsDB (Hong Kong)": {
    "last_try": "2026-11-17",
    "fail": 2
   },
   "JobStreet (Singapour)": {
-   "last_try": "2026-12-10",
-   "fail": 15,
+   "last_try": "2026-12-11",
+   "fail": 16,
    "last_ok": "2026-11-27T01:15+00:00"
   },
   "Jooble": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Adzuna (Singapour)": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Careerjet": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "eFinancialCareers (HK - IR Analyst)": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "JSearch (Google for Jobs)": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Google Jobs (SerpApi)": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Active Jobs DB (Workday & co)": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "HK Science Park (HKSTP)": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "HKMA": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "Alertes e-mail": {
-   "last_try": "2026-12-10",
+   "last_try": "2026-12-11",
    "fail": 0,
-   "last_ok": "2026-12-10T21:35+00:00"
+   "last_ok": "2026-12-11T22:37+00:00"
   },
   "JobStreet (Hong Kong)": {
-   "last_try": "2026-12-10",
-   "fail": 15,
+   "last_try": "2026-12-11",
+   "fail": 16,
    "last_ok": "2026-11-27T01:15+00:00"
   }
  },
@@ -7102,25 +7102,25 @@
  "Netflix::790319529702": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Netflix::790319431097": {
   "first_seen": "2026-11-17",
   "rej": "12 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Netflix::790319431251": {
   "first_seen": "2026-11-17",
   "rej": "12 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Netflix::790319429186": {
   "first_seen": "2026-11-17",
   "rej": "langue asiatique requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Netflix::790318773314": {
@@ -7132,7 +7132,7 @@
  "Netflix::790319451294": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Netflix::790318912417": {
@@ -7240,7 +7240,7 @@
  "OpenAI::110d820b-fcbe-4f02-9203-5b6145132e60": {
   "first_seen": "2026-11-17",
   "rej": "8 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "OpenAI::9cd24517-1055-45fb-a47c-e213452132d4": {
@@ -7252,13 +7252,13 @@
  "OpenAI::d4fed8a0-cf2a-49b1-b216-80d710827e16": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "OpenAI::50d89082-42a3-42ca-93f5-2110b87a3be6": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "OpenAI::16596d69-1e40-499b-9d62-13e6f6a498de": {
@@ -7276,43 +7276,43 @@
  "OpenAI::1da72072-cf6e-4f5c-acbf-d4f2a2a74612": {
   "first_seen": "2026-11-17",
   "rej": "indon\u00e9sien / malais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "OpenAI::70eba6e4-73e0-4cf9-a0d5-e49caeca9d7b": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Notion::414aea17-4326-4e95-84e6-09f87cb79468": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Notion::e2e5d89a-9cbc-4844-a04b-5f244e6fb03c": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Notion::a356be47-4b45-41c8-9fc9-9e3754d337bc": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Notion::9957dff5-6e43-4e6f-a929-1387585d24c6": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Notion::e3fe659f-6183-4345-9758-ccf4dd0fc9ac": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Dropbox::8249475": {
@@ -7324,7 +7324,7 @@
  "Snowflake::7cfc07dd-927e-4bb5-8a31-a4028cc00a17": {
   "first_seen": "2026-11-17",
   "rej": "langue asiatique requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Snowflake::be507782-82b6-44bc-a3fb-51567d97bbc2": {
@@ -7342,25 +7342,25 @@
  "Snowflake::237df466-e256-4b3d-b020-2f4ef569e39e": {
   "first_seen": "2026-11-17",
   "rej": "langue asiatique requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Asana::8279050": {
   "first_seen": "2026-11-17",
   "rej": "cor\u00e9en requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Asana::8189734": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Asana::8338198": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Miro::8c97b5a6-7018-445a-8a3b-f1ab356b7cac": {
@@ -7384,7 +7384,7 @@
  "Duolingo::8637185002": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Roblox::8047871": {
@@ -7396,43 +7396,43 @@
  "Riot Games::8351148": {
   "first_seen": "2026-11-17",
   "rej": "7 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Riot Games::8233687": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Riot Games::8287460": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Riot Games::7312899": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Riot Games::7615781": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Riot Games::8073587": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Block::5410307008": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Block::5183676008": {
@@ -7456,73 +7456,73 @@
  "Wiz::4682671006": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Vanta::55f57c1b-7a4b-4fb3-80c7-75f296085de2": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Klaviyo::7718462003": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Braze::8358094": {
   "first_seen": "2026-11-17",
   "rej": "8 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Braze::7984560": {
   "first_seen": "2026-11-17",
   "rej": "langue asiatique requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Braze::8079466": {
   "first_seen": "2026-11-17",
-  "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "rej": "tha\u00ef requis",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Braze::8232749": {
   "first_seen": "2026-11-17",
   "rej": "langue asiatique requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Braze::8280791": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Braze::8045088": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Braze::8358304": {
   "first_seen": "2026-11-17",
   "rej": "langue asiatique requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Mixpanel::8080833": {
   "first_seen": "2026-11-17",
   "rej": "indon\u00e9sien / malais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Mixpanel::8163735": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Mixpanel::8207137": {
@@ -7540,7 +7540,7 @@
  "Cohere::653e8ebb-bed4-4dae-b4bf-e936d6422a72": {
   "first_seen": "2026-11-17",
   "rej": "langue asiatique requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Cohere::85e808ab-ee45-4944-bedc-832bf933d0b6": {
@@ -7552,7 +7552,7 @@
  "Cohere::ada41b39-21a9-467c-a22c-9e907524af40": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Spotify::9838a290-bd6a-4233-acc3-bc5e4e6fa9c4": {
@@ -7564,31 +7564,31 @@
  "Binance::5002533101": {
   "first_seen": "2026-11-17",
   "rej": "langue asiatique requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5002703101": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5013528101": {
   "first_seen": "2026-11-17",
   "rej": "stage / CDD / temps partiel",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5002743101": {
   "first_seen": "2026-11-17",
   "rej": "stage / CDD / temps partiel",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5002599101": {
   "first_seen": "2026-11-17",
   "rej": "stage / CDD / temps partiel",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5025885101": {
@@ -7600,19 +7600,19 @@
  "Binance::5002491101": {
   "first_seen": "2026-11-17",
   "rej": "stage / CDD / temps partiel",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5015528101": {
   "first_seen": "2026-11-17",
   "rej": "stage / CDD / temps partiel",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5002319101": {
   "first_seen": "2026-11-17",
   "rej": "stage / CDD / temps partiel",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5002445101": {
@@ -7624,13 +7624,13 @@
  "Binance::5002421101": {
   "first_seen": "2026-11-17",
   "rej": "stage / CDD / temps partiel",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5002563101": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5002333101": {
@@ -7654,31 +7654,31 @@
  "Binance::5002365101": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5010474101": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5007958101": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5002256101": {
   "first_seen": "2026-11-17",
   "rej": "8 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5002327101": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5004603101": {
@@ -7690,43 +7690,43 @@
  "Binance::5014400101": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5002627101": {
   "first_seen": "2026-11-17",
   "rej": "6 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5002761101": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5013604101": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5004806101": {
   "first_seen": "2026-11-17",
   "rej": "6 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5004802101": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5013690101": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Binance::5009524101": {
@@ -7744,25 +7744,25 @@
  "Airwallex::dbb8d792-8ce0-4fdd-8953-b1d0aa0d3c0a": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Airwallex::0176529c-bc86-478f-8af1-88c5ad2baa88": {
   "first_seen": "2026-11-17",
   "rej": "4 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Airwallex::bcf0307f-f4d3-4dca-be57-727130f55dce": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Airwallex::947c82d4-e8e4-4701-b45c-8bbf84532f95": {
   "first_seen": "2026-11-17",
   "rej": "4 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Airwallex::4e664854-06c6-41ef-a66b-7cbd7c67c534": {
@@ -7774,13 +7774,13 @@
  "Airwallex::392c7dc0-93fb-4889-ae7e-8eaea66fbfeb": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Airwallex::b955a044-d70b-4cd7-8b86-1822bcc426f4": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Airwallex::27626ec4-7aad-4cee-b514-3813daf5b027": {
@@ -7792,7 +7792,7 @@
  "Airwallex::843e9be9-acf4-4fc9-a004-d8ec4e923073": {
   "first_seen": "2026-11-17",
   "rej": "4 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Airwallex::f5af682d-6fe5-47be-bebf-d0a60242c504": {
@@ -7804,25 +7804,25 @@
  "Airwallex::eb8926d0-842e-4229-9d57-7a666640c804": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Airwallex::6d3a75d6-292d-425d-89c4-1e9054e22b71": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Airwallex::59da3339-15fe-4a78-9541-e2bf340bc2bc": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Airwallex::963d63f1-5b72-474c-bd65-08763b8d3c3d": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Funding Societies::C6BD2E5FC6": {
@@ -7840,19 +7840,19 @@
  "Jane Street::8930127002": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Jane Street::8483248002": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Jane Street::8585152002": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Jane Street::8596771002": {
@@ -7864,31 +7864,31 @@
  "Jane Street::8816159002": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Jane Street::8630687002": {
   "first_seen": "2026-11-17",
   "rej": "stage / CDD / temps partiel",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Jane Street::8630713002": {
   "first_seen": "2026-11-17",
   "rej": "stage / CDD / temps partiel",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "IMC Trading::4845173101": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "IMC Trading::4785804101": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Hudson River Trading::8020012": {
@@ -7900,7 +7900,7 @@
  "Hudson River Trading::6705240": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Jump Trading::8248589": {
@@ -7918,31 +7918,31 @@
  "Back Market::a89c7c28-1349-46a9-bd42-acfce45136d8": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Delivery Hero::744000161723989": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Delivery Hero::744000162018389": {
   "first_seen": "2026-11-17",
   "rej": "allemand requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Delivery Hero::744000161986329": {
   "first_seen": "2026-11-17",
   "rej": "allemand requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Delivery Hero::744000161741159": {
   "first_seen": "2026-11-17",
   "rej": "allemand requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Delivery Hero::744000161421040": {
@@ -7954,13 +7954,13 @@
  "Delivery Hero::744000161230369": {
   "first_seen": "2026-11-17",
   "rej": "allemand requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Delivery Hero::744000161227705": {
   "first_seen": "2026-11-17",
   "rej": "allemand requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Delivery Hero::744000161211139": {
@@ -7978,25 +7978,25 @@
  "Delivery Hero::744000160141340": {
   "first_seen": "2026-11-17",
   "rej": "allemand requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Delivery Hero::744000159076681": {
   "first_seen": "2026-11-17",
   "rej": "allemand requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Delivery Hero::744000155469254": {
   "first_seen": "2026-11-17",
   "rej": "allemand requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Delivery Hero::744000155416639": {
   "first_seen": "2026-11-17",
   "rej": "allemand requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Delivery Hero::744000154939585": {
@@ -8044,19 +8044,19 @@
  "MyCareersFuture (Singapour)::f41509ae4d95fe33631fc1acbd4cc905": {
   "first_seen": "2026-11-17",
   "rej": "4 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::d5ae073d0607e29a318fcb121e2c27d1": {
   "first_seen": "2026-11-17",
   "rej": "8 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::c679b02d0a5b166515fccbcc8a39e501": {
   "first_seen": "2026-11-17",
   "rej": "4 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::4eb747fd8905cfe415737041e6c9d069": {
@@ -8116,7 +8116,7 @@
  "MyCareersFuture (Singapour)::d22656b8f2461cd67b77cc55c6637f71": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::500b34bc277324f8b4b0a3865a0f5ef1": {
@@ -8434,7 +8434,7 @@
  "MyCareersFuture (Singapour)::c0aa7534efd39ac2beecbd8671b45db7": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::e2436bdf9db18af41a4db2fc365b915b": {
@@ -8446,7 +8446,7 @@
  "MyCareersFuture (Singapour)::ad7c0e80739ee8c2dd4e3cc0e9c3bd41": {
   "first_seen": "2026-11-17",
   "rej": "chinois fortement souhait\u00e9",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::fe75e7780ff2c928e6f8809a987ab3bc": {
@@ -8494,7 +8494,7 @@
  "MyCareersFuture (Singapour)::37196f7615a71a288c6da47577b757a9": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::273e4a30f6a6be6ad212eab6c5462e7e": {
@@ -8518,7 +8518,7 @@
  "MyCareersFuture (Singapour)::3b6a630ee24fdeb194879b2067ad286c": {
   "first_seen": "2026-11-17",
   "rej": "21 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::be62de6366799f47ed9301276a391e10": {
@@ -8536,13 +8536,13 @@
  "MyCareersFuture (Singapour)::0cdafcb9ee9b985e75aebae4489a018b": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::64d4dfd0cc0d98093f5bf69f778ea246": {
   "first_seen": "2026-11-17",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::b1a9231921b232cfbf04142302fda5be": {
@@ -8566,7 +8566,7 @@
  "MyCareersFuture (Singapour)::463dd76788fcff7ee6ecc916b128e23c": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::230bfa9d343f0a48a0cf390f7b94a81a": {
@@ -8578,7 +8578,7 @@
  "MyCareersFuture (Singapour)::c64a5c53dde37c07172cc5458c0c7bfd": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::89c6a25d30f25bf6914b8ec78fb0cc13": {
@@ -8590,7 +8590,7 @@
  "MyCareersFuture (Singapour)::6197058ef7e060a557c8a576a27ddfef": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::2a4786c91d57e84391486b3c4783e94c": {
@@ -8758,13 +8758,13 @@
  "MyCareersFuture (Singapour)::ccf289d277c7182b4d42e4be40769e96": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::f04e25584e4db87b5114e1854ea9aafd": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::764b3b92b746bb6273438d8d59b1cd07": {
@@ -8800,7 +8800,7 @@
  "MyCareersFuture (Singapour)::25533a764f72129644baad87be85f551": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::9f233d0de2f52f3df4ce1a2174214378": {
@@ -8824,13 +8824,13 @@
  "MyCareersFuture (Singapour)::a6b6e293ecdaaa764529d419ee08db11": {
   "first_seen": "2026-11-17",
   "rej": "6 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::fd5a9fef1e9b60ec92cf6ef066569ca8": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::91aaf3d5f099df6719391c3199389f47": {
@@ -8854,31 +8854,31 @@
  "MyCareersFuture (Singapour)::ea89219f2857d6c8800f24294f92189b": {
   "first_seen": "2026-11-17",
   "rej": "8 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::bcbcd6f0958cd82c2d68597e5e0c8327": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::89f2a09a770657490dff976fc61db341": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::8eb9062b56c445cb9a0a341fdf5157bb": {
   "first_seen": "2026-11-17",
   "rej": "langue asiatique requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::26574e4729acbadcff1e261a9ddf112d": {
   "first_seen": "2026-11-17",
   "rej": "8 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::58459b8673d3c6753247bbf04169df50": {
@@ -8890,19 +8890,19 @@
  "MyCareersFuture (Singapour)::1c09799b4ff2f8d2f09bbb92593e6505": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::33aaab0689c41d47398b17e6528d9b6e": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::32e608422d1c3e83eaa61924f0d8887b": {
   "first_seen": "2026-11-17",
   "rej": "10 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::eeec329361214f82bfbe7b2cf8389eae": {
@@ -8956,7 +8956,7 @@
  "MyCareersFuture (Singapour)::b495dc4cd7a02ee95534742933d005ae": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::8506bb02780d1608f7fda4ad5e7239fc": {
@@ -9088,7 +9088,7 @@
  "MyCareersFuture (Singapour)::8d66fc8a81802629dc8bcf966a6d82fa": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::b1ff22451d0720ce923aaf8087cf1c50": {
@@ -9136,7 +9136,7 @@
  "MyCareersFuture (Singapour)::4e6072b7bb50e650291f75e3b949321a": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::cece10819bfd9fcd59a33e425aa94d30": {
@@ -9148,13 +9148,13 @@
  "MyCareersFuture (Singapour)::4e45f0ee0411b854b06d87f7e6cc26b3": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::8cde4856fabf942fa090b9468b2238cf": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::39fd99c1e1aab885af472bee21c1b6bc": {
@@ -9196,7 +9196,7 @@
  "MyCareersFuture (Singapour)::fd73d0c530fd2aa32ded2b2f492bd243": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::45113af7db33eee838067e19d493dcce": {
@@ -9232,7 +9232,7 @@
  "MyCareersFuture (Singapour)::f0ab16c17ff4472e4b42438d831aaec6": {
   "first_seen": "2026-11-17",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::013df1e9985fe1b562073fbe768de6c8": {
@@ -9328,7 +9328,7 @@
  "MyCareersFuture (Singapour)::76cf8520d3233a844250205da8856fb8": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::f87f3e73cef239c7b3f8f52796ac3baa": {
@@ -9340,7 +9340,7 @@
  "MyCareersFuture (Singapour)::a21ed7a5fdc281802f239f78190a1da3": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::c873ea86f9a1395ff76e2c965df8b015": {
@@ -9388,7 +9388,7 @@
  "MyCareersFuture (Singapour)::cd0f22a956a0e5dacc218802dd0c70e6": {
   "first_seen": "2026-11-17",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::7cdd5937d0048f887f5adbdf8a78c3ee": {
@@ -13432,7 +13432,7 @@
  "Binance::5028165101": {
   "first_seen": "2026-11-17",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "JobStreet (Singapour)::95411200": {
@@ -21958,7 +21958,7 @@
  "MyCareersFuture (Singapour)::362f573ab2ddb2b3b57172e5f5240b1b": {
   "first_seen": "2026-11-19",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-11-19",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::4611ac554b5477ed21538c832e46ca63": {
@@ -26875,7 +26875,7 @@
  "HK Science Park (HKSTP)::Site Supervisor (Macro Base Station Construction)-261": {
   "first_seen": "2026-11-20",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-11-20",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HK Science Park (HKSTP)::Postdoctoral Fellow-275": {
@@ -31480,7 +31480,7 @@
  "Notion::e95ff317-92fe-4e34-88da-a83fe093f017": {
   "first_seen": "2026-11-25",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Miro::5c10480d-4920-4c5a-bd70-057bc274867e": {
@@ -31735,7 +31735,7 @@
  "Airwallex::f35d1a33-3cb8-41b4-82d7-78777f703114": {
   "first_seen": "2026-11-25",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::25f0c9dc1f92b0fa8be21272b644e4c8": {
@@ -31747,7 +31747,7 @@
  "MyCareersFuture (Singapour)::a9d2cd3c67570212ea80e5ba0c50d666": {
   "first_seen": "2026-11-25",
   "rej": "7 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::63021b9a890fb862f55b6c4e5b6a5ba2": {
@@ -31849,13 +31849,13 @@
  "MyCareersFuture (Singapour)::1b843fb0aa097591b63310691d46c6eb": {
   "first_seen": "2026-11-25",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::a9f73eac737fb68355afea8749c2471d": {
   "first_seen": "2026-11-25",
   "rej": "10 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::4629652787efc48466aa96b0e4b9e6f7": {
@@ -31867,13 +31867,13 @@
  "MyCareersFuture (Singapour)::c640cf3bec0d9da0b73df507a000d88d": {
   "first_seen": "2026-11-25",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::6b800dfe19d2a15ff940231e8d22e217": {
   "first_seen": "2026-11-25",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::0fd589acc4404c4ae09956c56853022c": {
@@ -31885,7 +31885,7 @@
  "MyCareersFuture (Singapour)::8bb3ac07861fcd48f499901cee17d26e": {
   "first_seen": "2026-11-25",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "JobStreet (Hong Kong)::96119090": {
@@ -36703,19 +36703,19 @@
  "HSBC::563774612740062": {
   "first_seen": "2026-12-03",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774612734484": {
   "first_seen": "2026-12-03",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Point72::8959709002": {
   "first_seen": "2026-12-03",
   "rej": "stage / CDD / temps partiel",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Wise::744000164758829": {
@@ -36727,61 +36727,61 @@
  "Microsoft::1970393557111253": {
   "first_seen": "2026-12-03",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Microsoft::1970393557113303": {
   "first_seen": "2026-12-03",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Microsoft::1970393557021770": {
   "first_seen": "2026-12-03",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Microsoft::1970393557113811": {
   "first_seen": "2026-12-03",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Grab::744000164998040": {
   "first_seen": "2026-12-03",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MongoDB::8433369": {
   "first_seen": "2026-12-03",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Cloudflare::8304855": {
   "first_seen": "2026-12-03",
   "rej": "tha\u00ef requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Cloudflare::7783835": {
   "first_seen": "2026-12-03",
   "rej": "tha\u00ef requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Anthropic::5448886008": {
   "first_seen": "2026-12-03",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Agoda::8436192": {
   "first_seen": "2026-12-03",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Netflix::790317846030": {
@@ -36811,13 +36811,13 @@
  "OpenAI::316dc9f8-5b89-435e-8208-0c0c42281901": {
   "first_seen": "2026-12-03",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Riot Games::8401280": {
   "first_seen": "2026-12-03",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Payoneer::8428283": {
@@ -36829,109 +36829,109 @@
  "Xendit::8043813003": {
   "first_seen": "2026-12-03",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Bosch::744000164977039": {
   "first_seen": "2026-12-03",
   "rej": "allemand requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Bosch::744000164955539": {
   "first_seen": "2026-12-03",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "Bosch::744000164955189": {
   "first_seen": "2026-12-03",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::6f47695b8c2aec6ad0f4f2b159d9ad2d": {
   "first_seen": "2026-12-03",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::7759e3dd1616b6b74f2611f4aaf5b3c0": {
   "first_seen": "2026-12-03",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::c551c89c213c06e93a05b58ea57c223a": {
   "first_seen": "2026-12-03",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::1cf643d43a8bb3dcac4dee1c073a55ce": {
   "first_seen": "2026-12-03",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::acc3bd6bce1136496b298c233bf86201": {
   "first_seen": "2026-12-03",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::7760f0450276fb81d3e4ee5ace442b5c": {
   "first_seen": "2026-12-03",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::e884c57046a1c14aed56773bd5b75631": {
   "first_seen": "2026-12-03",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::61edce69960e86b63bccde111f25ae79": {
   "first_seen": "2026-12-03",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::6fffa487b571aaf8d523d3b41bfa87cc": {
   "first_seen": "2026-12-03",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::db3569a8c13490a93853f62cbb0aaaf8": {
   "first_seen": "2026-12-03",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::37f86973059fb5d93cecb9ec94114591": {
   "first_seen": "2026-12-03",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::e901dca5dff2af3ff4de638fad63a3a6": {
   "first_seen": "2026-12-03",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::ee759755535fb5f1a21ad4aba3030fd0": {
   "first_seen": "2026-12-03",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::cb8eb3a835d27e8e593ad8830f24b7eb": {
   "first_seen": "2026-12-03",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::952eb15188fd293af2e54af7aac34615": {
@@ -36955,19 +36955,19 @@
  "MyCareersFuture (Singapour)::af75b8625024bd738ff4a6db5d0e1ef2": {
   "first_seen": "2026-12-03",
   "rej": "allemand requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::8c8fc2eca4bfd2ae11cb6615a2fe7ded": {
   "first_seen": "2026-12-03",
   "rej": "japonais requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::c321325cacb7911ae9929e6cd73366dd": {
   "first_seen": "2026-12-03",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::d900c3d263b5a2e7eb56c32c8a3dbdae": {
@@ -36979,13 +36979,13 @@
  "MyCareersFuture (Singapour)::745e46ced1fed0724d05fd5b17dc357a": {
   "first_seen": "2026-12-03",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::c057df2f7bfbc09bae2390c26e562266": {
   "first_seen": "2026-12-03",
   "rej": "chinois requis",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::384ef41b33e59ac9b2e2ff69a0679b10": {
@@ -36997,13 +36997,13 @@
  "MyCareersFuture (Singapour)::050feee823e8206e4996a9dc9d5dc422": {
   "first_seen": "2026-12-03",
   "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "MyCareersFuture (Singapour)::5079044b3b77890ae21df0cba7a7aef1": {
   "first_seen": "2026-12-03",
   "rej": "m\u00e9tier hors cible",
-  "checked": "2026-12-03",
+  "checked": "2026-12-11",
   "rv": 5
  },
  "HSBC::563774612738266": {
@@ -40695,5 +40695,599 @@
  },
  "HK Science Park (HKSTP)::Marketing assistant-414": {
   "first_seen": "2026-12-10"
+ },
+ "HSBC::563774607739385": {
+  "first_seen": "2026-12-11",
+  "rej": "chinois requis",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "Microsoft::1970393557131492": {
+  "first_seen": "2026-12-11",
+  "rej": "japonais requis",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "Grab::744000166586979": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "Amazon / AWS::10626706": {
+  "first_seen": "2026-12-11",
+  "rej": "japonais requis",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "Amazon / AWS::10626618": {
+  "first_seen": "2026-12-11",
+  "rej": "langue asiatique requis",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "OpenAI::e90ef6c6-f010-431b-85f4-398cc49459e2": {
+  "first_seen": "2026-12-11",
+  "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "Notion::9f585733-0e7a-439a-86ee-3a5901e09046": {
+  "first_seen": "2026-12-11",
+  "rej": "chinois requis",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "Hudson River Trading::8447676": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::e3f3da6b4dea63f6788f331214e60d71": {
+  "first_seen": "2026-12-11",
+  "rej": "cor\u00e9en requis",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::94637abc137abef9eb4a7d36d0af4175": {
+  "first_seen": "2026-12-11",
+  "rej": "9 ans d'exp\u00e9rience demand\u00e9s",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::17c74f3ebf296ab737c4bc80e7ea65bf": {
+  "first_seen": "2026-12-11",
+  "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::a71578fa0ca37dcdf29cb2fc99f9377e": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::5035dfeab51a72dc09ea0b95b62a57ed": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::131bf1ff95481d572ede3038ca2acfdb": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::c9585eafe524ea77a916ed69ce93ea0f": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::82d2a797874f7f8a854eaa3bec9a921b": {
+  "first_seen": "2026-12-11",
+  "rej": "10 ans d'exp\u00e9rience demand\u00e9s",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::070578f8f1b2ab5ad98354c98ace41e5": {
+  "first_seen": "2026-12-11",
+  "rej": "chinois requis",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::edf63d65e850a2835bda2d82083ba40d": {
+  "first_seen": "2026-12-11",
+  "rej": "chinois requis",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::b731a8f7f04ef989d7df3249bb0d8dc7": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::f57bfcfaa30ef9d74d76edf1abd76729": {
+  "first_seen": "2026-12-11",
+  "rej": "allemand requis",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::c51f41187d3ceb893a0d8739fa063921": {
+  "first_seen": "2026-12-11",
+  "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::a6e0d43880c0d2a23db991bb03a2b96d": {
+  "first_seen": "2026-12-11",
+  "rej": "7 ans d'exp\u00e9rience demand\u00e9s",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::8e3e7a43abcb9dbb030fb42951503f84": {
+  "first_seen": "2026-12-11",
+  "rej": "5 ans d'exp\u00e9rience demand\u00e9s",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::ef3acc735d78d31797834b3284d8a7a8": {
+  "first_seen": "2026-12-11",
+  "rej": "6 ans d'exp\u00e9rience demand\u00e9s",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::1a19b4f628aace7b0b05e46a5819c2d1": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::edf91253484b535111ed7df8d08629da": {
+  "first_seen": "2026-12-11",
+  "rej": "10 ans d'exp\u00e9rience demand\u00e9s",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "MyCareersFuture (Singapour)::9f393239158a4ea6488aff4545d36b33": {
+  "first_seen": "2026-12-11",
+  "rej": "7 ans d'exp\u00e9rience demand\u00e9s",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Medical Affairs Assistant-6": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Business Analyst / Project Coordinator-21": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Technical Specialist-28": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Research Officer (C2i145-RP4)-33": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Research Assistant I/II-36": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Project Manager Assitant Intership-45": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Postdoctoral Research Scientist-72": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Program Manager-79": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Postdoctoral Research Fellow, Robot Fault Diagnosis and Fault-Tolerant Control-84": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Postdoctoral Researcher-119": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::AI Scientist-153": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Researcher- Power Semiconductor Chips and Modules-157": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::project supervisor-185": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Research Assistant (H01-2022-082)-195": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Research Scientist-203": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Research and Development Support Manager-221": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Postdoctoral Research Fellow, Robot Perception (Computer Vision)-230": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Post-doctoral Fellows / Research Assistant I/II-231": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Research Assistant II (C2i143-RP3)-235": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Cancer Immunologist Postdoctoral Fellow (RTH)-270": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::In vivo scientist-287": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::AI Scientist (Drug Discovery)-291": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Associate Consultant (Precision Oncology)-302": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Post-doctoral Fellow / Research Officer-330": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::R&D Project Manager-332": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Post-doctoral Fellow (Ref.: H01/2026/112)-335": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Junior Microbiologist-339": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Associate Consultant (Paediatric Genomics & Rare Diseases)-344": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Post-doctoral Fellow / Assistant Research Officer / Research Officer (AI-Driven Antiviral Drug Discovery Targeting Conserved RNA Structures in RNA Viruses)-346": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Growth Marketer-385": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Product R&D Manager-391": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Post-doctoral Fellow (H01/2022/081)-393": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Postdoctoral Research Fellow, Sensor Fusion (Sensor-Error Modelling)-397": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Technical Business Coordinator(Plasmid Products)-398": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Postdoctoral Fellow (Prof. Naoto Hirano Team)-402": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::VFX Artist (Game Effects)-405": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Bioinformatician (Postdoctoral Research Fellow/ Research Assistant)-422": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Public Health Researcher-430": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Electronics Engineee-431": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Research Assistant (AI-assisted Microfluidics)-465": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Postdoctoral Research Fellow, Positioning Integrity and Mapping-470": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Postdoctoral Fellow (Dr. Steven Chan Team)-473": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Lab technician-475": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Blockchain Researcher-499": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Research Scientist-500": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Global Alliance & Ecosystem Manager-501": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Research Scientist - Computational Chemistry-502": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Scientist, Preclinical Pharmacology-513": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HK Science Park (HKSTP)::Research Assistant I (C2i144-RP1)-516": {
+  "first_seen": "2026-12-11",
+  "rej": "m\u00e9tier hors cible",
+  "checked": "2026-12-11",
+  "rv": 5
+ },
+ "HSBC::563774612808914": {
+  "first_seen": "2026-12-11"
+ },
+ "Grab::744000166587029": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::0205c4d805a42a9230f8994cce0d1258": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::de2bb97c3afac96be98d7f40aa65a74b": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::c3c7788b78af4933ec12d5dffef8d1bb": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::292c244c4c88fae9de4bc56751206205": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::3d3dadf6410a3bbefc15901263178db6": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::31cf1d3446cacb5a01a51033d11fd458": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::836691441a0ebf4f8ab76347f6e36723": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::25884d869b41b8f57b3dfc1e1252deb5": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::d17bb962aa872d04b2d47afaf8245a96": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::51dedc16a96a0d565aaed0394b271d40": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::c6f498c6915500800ecb4c1b97d1785d": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::d9693da2d048e322bdecc8420d856697": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::38d2d220287fbc45dd59f4ec3c152c9f": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::7f36989039cb9610eadd0b3e775e3d46": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::b4f94f93e3bbeb419ed6f7faaae1e727": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::f794c1ceccb5d9a5c82756f9de5dd066": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::ba141f13fe6364f3d1c68dd5a613d2ae": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::1caa94a2effc73d65438c9def073c8b5": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::4a065de0fa39b52144d9436a29ba431f": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::f1d29173853994217c5f705956d41455": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::b36d5bf1f97f557d0185daf43d5cacba": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::beeb6190b66a1640f390c8c3b8020e8e": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::4825d25a83390537ff1c57c7cc0f3c24": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::1a23e7f1cfa2683c1cbf670a76157519": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::6667b61105427a4f51dacb4bb5dd368f": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::ba5efea2cc958cc59b26b222c2735a3f": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::2c723031612177758850ae735c0e5a5f": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::b4487fdab1ebb9e46c2d97e39a034667": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::061a5d793c457ae805ab56d340f180f9": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::c5270391e9d8a6443123d4447b23d8eb": {
+  "first_seen": "2026-12-11"
+ },
+ "MyCareersFuture (Singapour)::29235281ff3cca76a83623d8a12485d6": {
+  "first_seen": "2026-12-11"
+ },
+ "HK Science Park (HKSTP)::Digital Marketing Officer-22": {
+  "first_seen": "2026-12-11"
+ },
+ "HK Science Park (HKSTP)::Digital Marketing Intership-44": {
+  "first_seen": "2026-12-11"
+ },
+ "HK Science Park (HKSTP)::Product Specialist-46": {
+  "first_seen": "2026-12-11"
+ },
+ "HK Science Park (HKSTP)::Product Development Scientist (Ref.: H01/2026/118)-47": {
+  "first_seen": "2026-12-11"
+ },
+ "HK Science Park (HKSTP)::Product Manager \u2013 Brand & Growth-111": {
+  "first_seen": "2026-12-11"
+ },
+ "HK Science Park (HKSTP)::Outreach Officer & Sales & Marketing-192": {
+  "first_seen": "2026-12-11"
+ },
+ "HK Science Park (HKSTP)::Marketing & Event Management Assistant-224": {
+  "first_seen": "2026-12-11"
+ },
+ "HK Science Park (HKSTP)::Global Marketing Executive-288": {
+  "first_seen": "2026-12-11"
+ },
+ "HK Science Park (HKSTP)::Business Development Manager-292": {
+  "first_seen": "2026-12-11"
+ },
+ "HK Science Park (HKSTP)::Business Development and Marketing Assistant-299": {
+  "first_seen": "2026-12-11"
+ },
+ "HK Science Park (HKSTP)::Business Development Manager-338": {
+  "first_seen": "2026-12-11"
+ },
+ "HK Science Park (HKSTP)::Sales Executive\uff08B2B,Fresh Grad Welcome\uff09-424": {
+  "first_seen": "2026-12-11"
+ },
+ "HK Science Park (HKSTP)::Marketing assistant-436": {
+  "first_seen": "2026-12-11"
  }
 }
