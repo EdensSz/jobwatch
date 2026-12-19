@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T18:01:23Z",
- "generated_paris": "19/12/2026 19:01",
- "offers_total": 1993,
- "offers_kept": 1374,
- "new_today": 10,
- "reused_from_previous": 1986,
+ "generated_at": "2026-12-19T20:54:58Z",
+ "generated_paris": "19/12/2026 21:54",
+ "offers_total": 1991,
+ "offers_kept": 1375,
+ "new_today": 11,
+ "reused_from_previous": 1989,
  "ai_calls": 0,
  "sources": [
   {
@@ -17,7 +17,7 @@
   {
    "name": "J.P. Morgan",
    "ok": true,
-   "read": 140,
+   "read": 136,
    "kept": 0,
    "reused": 12
   },
@@ -73,7 +73,7 @@
   {
    "name": "Adyen",
    "ok": true,
-   "read": 206,
+   "read": 207,
    "kept": 0,
    "reused": 5
   },
@@ -112,7 +112,7 @@
    "ok": true,
    "read": 413,
    "kept": 0,
-   "reused": 3
+   "reused": 4
   },
   {
    "name": "Bybit",
@@ -207,7 +207,7 @@
    "ok": true,
    "read": 392,
    "kept": 1,
-   "reused": 13
+   "reused": 15
   },
   {
    "name": "MongoDB",
@@ -342,7 +342,7 @@
   {
    "name": "OpenAI",
    "ok": true,
-   "read": 907,
+   "read": 906,
    "kept": 0,
    "reused": 8,
    "ats": "ashby",
@@ -414,7 +414,7 @@
   {
    "name": "Robinhood",
    "ok": true,
-   "read": 214,
+   "read": 215,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -423,7 +423,7 @@
   {
    "name": "Affirm",
    "ok": true,
-   "read": 219,
+   "read": 218,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -630,7 +630,7 @@
   {
    "name": "Samsara",
    "ok": true,
-   "read": 314,
+   "read": 313,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -818,11 +818,12 @@
   },
   {
    "name": "Hugging Face",
-   "ok": false,
+   "ok": true,
    "read": 0,
    "kept": 0,
    "reused": 0,
-   "error": "429 après 5 essai(s) pour https://apply.workable.com/api/v1/widget/accounts/huggingface"
+   "ats": "",
+   "no_ats": true
   },
   {
    "name": "Perplexity",
@@ -1583,11 +1584,11 @@
   {
    "name": "PAI Partners",
    "ok": true,
-   "read": 0,
+   "read": 4,
    "kept": 0,
    "reused": 0,
-   "ats": "",
-   "no_ats": true
+   "ats": "recruitee",
+   "no_ats": false
   },
   {
    "name": "EQT",
@@ -2321,11 +2322,11 @@
   {
    "name": "Personio",
    "ok": true,
-   "read": 0,
+   "read": 1,
    "kept": 0,
    "reused": 0,
-   "ats": "",
-   "no_ats": true
+   "ats": "recruitee",
+   "no_ats": false
   },
   {
    "name": "Bosch",
@@ -2664,8 +2665,8 @@
    "name": "MyCareersFuture (Singapour)",
    "ok": true,
    "read": 1520,
-   "kept": 3,
-   "reused": 732,
+   "kept": 1,
+   "reused": 737,
    "aggregator": true
   },
   {
@@ -2768,26 +2769,26 @@
    "aggregator": true
   }
  ],
- "seconds": 210,
+ "seconds": 201,
  "ai_provider": "",
  "ai_reviewed": 0,
- "ai_pending": 1374,
+ "ai_pending": 1375,
  "ai_models": [],
  "ai_error": "",
  "funnel": {
   "read": 25714,
-  "reused": 2202,
+  "reused": 2210,
   "rejected": {
-   "lieu": 17429,
-   "langue": 24,
+   "lieu": 17430,
+   "langue": 21,
    "niveau": 1293,
-   "metier": 858,
+   "metier": 857,
    "ancienne": 88,
    "autre": 159
   },
-  "kept": 1374,
-  "langs_ok": 1348,
-  "sources_ok": 314,
+  "kept": 1375,
+  "langs_ok": 1349,
+  "sources_ok": 315,
   "sources_total": 317
  }
 }
