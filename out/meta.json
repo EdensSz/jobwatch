@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-19T20:54:58Z",
- "generated_paris": "19/12/2026 21:54",
- "offers_total": 1991,
- "offers_kept": 1375,
- "new_today": 11,
- "reused_from_previous": 1989,
+ "generated_at": "2026-12-20T11:23:43Z",
+ "generated_paris": "20/12/2026 12:23",
+ "offers_total": 2000,
+ "offers_kept": 1391,
+ "new_today": 18,
+ "reused_from_previous": 1923,
  "ai_calls": 0,
  "sources": [
   {
    "name": "HSBC",
    "ok": true,
-   "read": 263,
+   "read": 262,
    "kept": 0,
-   "reused": 61
+   "reused": 59
   },
   {
    "name": "J.P. Morgan",
    "ok": true,
-   "read": 136,
+   "read": 135,
    "kept": 0,
-   "reused": 12
+   "reused": 10
   },
   {
    "name": "General Atlantic",
@@ -74,15 +74,15 @@
    "name": "Adyen",
    "ok": true,
    "read": 207,
-   "kept": 0,
-   "reused": 5
+   "kept": 1,
+   "reused": 4
   },
   {
    "name": "Carta",
    "ok": true,
    "read": 62,
    "kept": 0,
-   "reused": 2
+   "reused": 1
   },
   {
    "name": "Thunes",
@@ -110,14 +110,14 @@
   {
    "name": "OKX",
    "ok": true,
-   "read": 413,
+   "read": 412,
    "kept": 0,
-   "reused": 4
+   "reused": 3
   },
   {
    "name": "Bybit",
    "ok": true,
-   "read": 168,
+   "read": 170,
    "kept": 0,
    "reused": 0
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "read": 149,
    "kept": 0,
-   "reused": 30
+   "reused": 28
   },
   {
    "name": "Grab",
@@ -207,14 +207,14 @@
    "ok": true,
    "read": 392,
    "kept": 1,
-   "reused": 15
+   "reused": 13
   },
   {
    "name": "MongoDB",
    "ok": true,
    "read": 455,
    "kept": 0,
-   "reused": 5
+   "reused": 4
   },
   {
    "name": "GitLab",
@@ -228,12 +228,12 @@
    "ok": true,
    "read": 331,
    "kept": 0,
-   "reused": 8
+   "reused": 7
   },
   {
    "name": "Zscaler",
    "ok": true,
-   "read": 345,
+   "read": 344,
    "kept": 0,
    "reused": 12
   },
@@ -247,7 +247,7 @@
   {
    "name": "Elastic",
    "ok": true,
-   "read": 324,
+   "read": 323,
    "kept": 0,
    "reused": 3
   },
@@ -268,14 +268,14 @@
   {
    "name": "Cloudflare",
    "ok": true,
-   "read": 561,
+   "read": 560,
    "kept": 0,
-   "reused": 16
+   "reused": 15
   },
   {
    "name": "Anthropic",
    "ok": true,
-   "read": 726,
+   "read": 725,
    "kept": 0,
    "reused": 10
   },
@@ -284,12 +284,12 @@
    "ok": true,
    "read": 189,
    "kept": 0,
-   "reused": 3
+   "reused": 2
   },
   {
    "name": "Agoda",
    "ok": true,
-   "read": 299,
+   "read": 300,
    "kept": 0,
    "reused": 7
   },
@@ -337,12 +337,12 @@
    "ok": true,
    "read": 28,
    "kept": 0,
-   "reused": 5
+   "reused": 3
   },
   {
    "name": "OpenAI",
    "ok": true,
-   "read": 906,
+   "read": 904,
    "kept": 0,
    "reused": 8,
    "ats": "ashby",
@@ -360,7 +360,7 @@
   {
    "name": "Notion",
    "ok": true,
-   "read": 173,
+   "read": 172,
    "kept": 0,
    "reused": 11,
    "ats": "ashby",
@@ -488,7 +488,7 @@
    "ok": true,
    "read": 404,
    "kept": 0,
-   "reused": 8,
+   "reused": 6,
    "ats": "ashby",
    "no_ats": false
   },
@@ -523,15 +523,15 @@
    "name": "Canva",
    "ok": true,
    "read": 3,
-   "kept": 0,
-   "reused": 3,
+   "kept": 2,
+   "reused": 0,
    "ats": "smartrecruiters",
    "no_ats": false
   },
   {
    "name": "Miro",
    "ok": true,
-   "read": 10,
+   "read": 11,
    "kept": 0,
    "reused": 0,
    "ats": "ashby",
@@ -576,7 +576,7 @@
   {
    "name": "Roblox",
    "ok": true,
-   "read": 256,
+   "read": 257,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -630,7 +630,7 @@
   {
    "name": "Samsara",
    "ok": true,
-   "read": 313,
+   "read": 312,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -666,7 +666,7 @@
   {
    "name": "Wiz",
    "ok": true,
-   "read": 84,
+   "read": 83,
    "kept": 0,
    "reused": 1,
    "ats": "greenhouse",
@@ -972,11 +972,11 @@
   {
    "name": "Meta",
    "ok": true,
-   "read": 0,
+   "read": 1,
    "kept": 0,
    "reused": 0,
-   "ats": "",
-   "no_ats": true
+   "ats": "recruitee",
+   "no_ats": false
   },
   {
    "name": "Oracle",
@@ -1188,9 +1188,9 @@
   {
    "name": "Binance",
    "ok": true,
-   "read": 232,
-   "kept": 0,
-   "reused": 39,
+   "read": 231,
+   "kept": 1,
+   "reused": 36,
    "ats": "greenhouse",
    "no_ats": false
   },
@@ -1252,8 +1252,8 @@
    "name": "Airwallex",
    "ok": true,
    "read": 521,
-   "kept": 0,
-   "reused": 22,
+   "kept": 2,
+   "reused": 19,
    "ats": "ashby",
    "no_ats": false
   },
@@ -1413,7 +1413,7 @@
   {
    "name": "Alan",
    "ok": true,
-   "read": 122,
+   "read": 121,
    "kept": 0,
    "reused": 0,
    "ats": "ashby",
@@ -1504,8 +1504,8 @@
    "name": "Jane Street",
    "ok": true,
    "read": 214,
-   "kept": 0,
-   "reused": 8,
+   "kept": 1,
+   "reused": 7,
    "ats": "greenhouse",
    "no_ats": false
   },
@@ -1523,7 +1523,7 @@
    "ok": true,
    "read": 135,
    "kept": 0,
-   "reused": 4,
+   "reused": 3,
    "ats": "greenhouse",
    "no_ats": false
   },
@@ -1584,11 +1584,11 @@
   {
    "name": "PAI Partners",
    "ok": true,
-   "read": 4,
+   "read": 0,
    "kept": 0,
    "reused": 0,
-   "ats": "recruitee",
-   "no_ats": false
+   "ats": "",
+   "no_ats": true
   },
   {
    "name": "EQT",
@@ -2664,9 +2664,9 @@
   {
    "name": "MyCareersFuture (Singapour)",
    "ok": true,
-   "read": 1520,
-   "kept": 1,
-   "reused": 737,
+   "read": 1521,
+   "kept": 33,
+   "reused": 691,
    "aggregator": true
   },
   {
@@ -2681,20 +2681,18 @@
   {
    "name": "JobStreet (Hong Kong)",
    "ok": false,
-   "skipped": true,
    "read": 0,
    "kept": 0,
    "reused": 834,
-   "error": "en quarantaine (23 échecs de suite)"
+   "error": "403 Client Error: Forbidden for url: https://ph.jobstreet.com/api/jobsearch/v5/search?siteKey=PH-Main&sourcesystem=houst"
   },
   {
    "name": "JobStreet (Singapour)",
    "ok": false,
-   "skipped": true,
    "read": 0,
    "kept": 0,
    "reused": 155,
-   "error": "en quarantaine (23 échecs de suite)"
+   "error": "403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&sourcesystem=houst"
   },
   {
    "name": "Jooble",
@@ -2747,9 +2745,9 @@
   {
    "name": "HK Science Park (HKSTP)",
    "ok": true,
-   "read": 0,
-   "kept": 0,
-   "reused": 0,
+   "read": 594,
+   "kept": 14,
+   "reused": 11,
    "aggregator": true
   },
   {
@@ -2769,25 +2767,25 @@
    "aggregator": true
   }
  ],
- "seconds": 201,
+ "seconds": 189,
  "ai_provider": "",
  "ai_reviewed": 0,
- "ai_pending": 1375,
+ "ai_pending": 1391,
  "ai_models": [],
  "ai_error": "",
  "funnel": {
-  "read": 25714,
-  "reused": 2210,
+  "read": 26297,
+  "reused": 2145,
   "rejected": {
-   "lieu": 17430,
-   "langue": 21,
-   "niveau": 1293,
-   "metier": 857,
-   "ancienne": 88,
-   "autre": 159
+   "lieu": 17432,
+   "langue": 78,
+   "niveau": 1389,
+   "metier": 1078,
+   "ancienne": 150,
+   "autre": 266
   },
-  "kept": 1375,
-  "langs_ok": 1349,
+  "kept": 1391,
+  "langs_ok": 1365,
   "sources_ok": 315,
   "sources_total": 317
  }
