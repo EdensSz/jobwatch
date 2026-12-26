@@ -1,26 +1,27 @@
 {
- "generated_at": "2026-12-26T12:10:02Z",
- "generated_paris": "26/12/2026 13:10",
- "offers_total": 1940,
- "offers_kept": 1332,
- "new_today": 2,
- "reused_from_previous": 1834,
+ "generated_at": "2026-12-26T18:34:36Z",
+ "generated_paris": "26/12/2026 19:34",
+ "offers_total": 1926,
+ "offers_kept": 1325,
+ "new_today": 4,
+ "reused_from_previous": 1918,
  "ai_calls": 0,
  "sources": [
   {
    "name": "HSBC",
    "ok": true,
    "read": 246,
-   "kept": 1,
-   "reused": 56
+   "kept": 0,
+   "reused": 61
   },
   {
    "name": "J.P. Morgan",
    "ok": false,
+   "skipped": true,
    "read": 0,
    "kept": 0,
    "reused": 7,
-   "error": "Expecting value: line 1 column 1 (char 0)"
+   "error": "en quarantaine (4 échecs de suite)"
   },
   {
    "name": "General Atlantic",
@@ -48,7 +49,7 @@
    "ok": true,
    "read": 60,
    "kept": 0,
-   "reused": 1
+   "reused": 2
   },
   {
    "name": "ExodusPoint",
@@ -69,7 +70,7 @@
    "ok": true,
    "read": 721,
    "kept": 0,
-   "reused": 29
+   "reused": 30
   },
   {
    "name": "Adyen",
@@ -90,7 +91,7 @@
    "ok": true,
    "read": 39,
    "kept": 0,
-   "reused": 2
+   "reused": 3
   },
   {
    "name": "Wise",
@@ -178,16 +179,16 @@
   {
    "name": "Microsoft",
    "ok": true,
-   "read": 132,
+   "read": 131,
    "kept": 0,
-   "reused": 23
+   "reused": 24
   },
   {
    "name": "Grab",
    "ok": true,
    "read": 124,
-   "kept": 2,
-   "reused": 7
+   "kept": 0,
+   "reused": 12
   },
   {
    "name": "ServiceNow",
@@ -208,7 +209,7 @@
    "ok": true,
    "read": 375,
    "kept": 1,
-   "reused": 13
+   "reused": 15
   },
   {
    "name": "MongoDB",
@@ -222,21 +223,21 @@
    "ok": true,
    "read": 246,
    "kept": 0,
-   "reused": 3
+   "reused": 4
   },
   {
    "name": "Okta",
    "ok": true,
-   "read": 314,
-   "kept": 2,
-   "reused": 6
+   "read": 313,
+   "kept": 0,
+   "reused": 8
   },
   {
    "name": "Zscaler",
    "ok": true,
    "read": 320,
    "kept": 0,
-   "reused": 9
+   "reused": 10
   },
   {
    "name": "Pure Storage",
@@ -250,7 +251,7 @@
    "ok": true,
    "read": 316,
    "kept": 0,
-   "reused": 2
+   "reused": 3
   },
   {
    "name": "Twilio",
@@ -264,19 +265,19 @@
    "ok": true,
    "read": 234,
    "kept": 0,
-   "reused": 4
+   "reused": 5
   },
   {
    "name": "Cloudflare",
    "ok": true,
    "read": 542,
-   "kept": 1,
-   "reused": 12
+   "kept": 0,
+   "reused": 13
   },
   {
    "name": "Anthropic",
    "ok": true,
-   "read": 736,
+   "read": 738,
    "kept": 0,
    "reused": 10
   },
@@ -331,7 +332,7 @@
    "ok": true,
    "read": 2000,
    "kept": 0,
-   "reused": 12
+   "reused": 13
   },
   {
    "name": "Netflix",
@@ -345,7 +346,7 @@
    "ok": true,
    "read": 878,
    "kept": 0,
-   "reused": 5,
+   "reused": 7,
    "ats": "ashby",
    "no_ats": false
   },
@@ -363,7 +364,7 @@
    "ok": true,
    "read": 174,
    "kept": 0,
-   "reused": 8,
+   "reused": 9,
    "ats": "ashby",
    "no_ats": false
   },
@@ -631,7 +632,7 @@
   {
    "name": "Samsara",
    "ok": true,
-   "read": 311,
+   "read": 312,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -820,11 +821,11 @@
   {
    "name": "Hugging Face",
    "ok": true,
-   "read": 7,
+   "read": 0,
    "kept": 0,
    "reused": 0,
-   "ats": "workable",
-   "no_ats": false
+   "ats": "",
+   "no_ats": true
   },
   {
    "name": "Perplexity",
@@ -973,11 +974,11 @@
   {
    "name": "Meta",
    "ok": true,
-   "read": 1,
+   "read": 0,
    "kept": 0,
    "reused": 0,
-   "ats": "recruitee",
-   "no_ats": false
+   "ats": "",
+   "no_ats": true
   },
   {
    "name": "Oracle",
@@ -1045,7 +1046,7 @@
   {
    "name": "Monzo",
    "ok": true,
-   "read": 63,
+   "read": 62,
    "kept": 0,
    "reused": 0,
    "ats": "greenhouse",
@@ -1191,7 +1192,7 @@
    "ok": true,
    "read": 236,
    "kept": 0,
-   "reused": 39,
+   "reused": 40,
    "ats": "greenhouse",
    "no_ats": false
   },
@@ -1254,7 +1255,7 @@
    "ok": true,
    "read": 526,
    "kept": 0,
-   "reused": 22,
+   "reused": 24,
    "ats": "ashby",
    "no_ats": false
   },
@@ -1506,7 +1507,7 @@
    "ok": true,
    "read": 212,
    "kept": 0,
-   "reused": 8,
+   "reused": 9,
    "ats": "greenhouse",
    "no_ats": false
   },
@@ -1542,7 +1543,7 @@
    "ok": true,
    "read": 57,
    "kept": 0,
-   "reused": 1,
+   "reused": 3,
    "ats": "greenhouse",
    "no_ats": false
   },
@@ -1585,11 +1586,11 @@
   {
    "name": "PAI Partners",
    "ok": true,
-   "read": 0,
+   "read": 6,
    "kept": 0,
    "reused": 0,
-   "ats": "",
-   "no_ats": true
+   "ats": "recruitee",
+   "no_ats": false
   },
   {
    "name": "EQT",
@@ -1891,10 +1892,10 @@
   {
    "name": "LVMH",
    "ok": true,
-   "read": 32,
+   "read": 0,
    "kept": 0,
    "reused": 0,
-   "ats": "recruitee",
+   "ats": "smartrecruiters",
    "no_ats": false
   },
   {
@@ -2298,7 +2299,7 @@
    "ok": true,
    "read": 73,
    "kept": 0,
-   "reused": 19,
+   "reused": 21,
    "ats": "smartrecruiters",
    "no_ats": false
   },
@@ -2323,11 +2324,11 @@
   {
    "name": "Personio",
    "ok": true,
-   "read": 0,
+   "read": 1,
    "kept": 0,
    "reused": 0,
-   "ats": "",
-   "no_ats": true
+   "ats": "recruitee",
+   "no_ats": false
   },
   {
    "name": "Bosch",
@@ -2665,9 +2666,9 @@
   {
    "name": "MyCareersFuture (Singapour)",
    "ok": true,
-   "read": 1456,
-   "kept": 60,
-   "reused": 584,
+   "read": 1434,
+   "kept": 5,
+   "reused": 650,
    "aggregator": true
   },
   {
@@ -2682,18 +2683,20 @@
   {
    "name": "JobStreet (Hong Kong)",
    "ok": false,
+   "skipped": true,
    "read": 0,
    "kept": 0,
    "reused": 834,
-   "error": "403 Client Error: Forbidden for url: https://ph.jobstreet.com/api/jobsearch/v5/search?siteKey=PH-Main&sourcesystem=houst"
+   "error": "en quarantaine (30 échecs de suite)"
   },
   {
    "name": "JobStreet (Singapour)",
    "ok": false,
+   "skipped": true,
    "read": 0,
    "kept": 0,
    "reused": 155,
-   "error": "403 Client Error: Forbidden for url: https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&sourcesystem=houst"
+   "error": "en quarantaine (30 échecs de suite)"
   },
   {
    "name": "Jooble",
@@ -2768,25 +2771,25 @@
    "aggregator": true
   }
  ],
- "seconds": 351,
+ "seconds": 180,
  "ai_provider": "",
  "ai_reviewed": 0,
- "ai_pending": 1332,
+ "ai_pending": 1325,
  "ai_models": [],
  "ai_error": "",
  "funnel": {
-  "read": 25318,
-  "reused": 2012,
+  "read": 25263,
+  "reused": 2113,
   "rejected": {
-   "lieu": 17265,
-   "langue": 46,
-   "niveau": 1254,
-   "metier": 857,
+   "lieu": 17253,
+   "langue": 25,
+   "niveau": 1233,
+   "metier": 843,
    "ancienne": 70,
-   "autre": 141
+   "autre": 140
   },
-  "kept": 1332,
-  "langs_ok": 1308,
+  "kept": 1325,
+  "langs_ok": 1301,
   "sources_ok": 314,
   "sources_total": 317
  }
